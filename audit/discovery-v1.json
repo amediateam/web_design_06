@@ -1,0 +1,412 @@
+{
+  "limit": 100,
+  "remaining_queue": 0,
+  "resources": [
+    {
+      "url": "https://gethoy.app/?ref=onepagelove",
+      "kind": "page",
+      "status": 200,
+      "final_url": "https://gethoy.app/?ref=onepagelove",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 55871,
+      "sha256": "dc45a1d1c02afaac1bdeb6ba99376a6a7e4c18484e59e4fdfa0d0d9b1d757e68",
+      "truncated": false,
+      "scripts": [
+        {},
+        {
+          "src": "/assets/site.js",
+          "defer": null
+        },
+        {
+          "src": "/assets/face.js",
+          "defer": null
+        },
+        {
+          "src": "/assets/field.js",
+          "defer": null
+        },
+        {
+          "src": "/assets/hoy.js",
+          "defer": null
+        },
+        {
+          "src": "https://static.cloudflareinsights.com/beacon.min.js",
+          "defer": null
+        }
+      ],
+      "inline_scripts": [
+        {
+          "bytes": 198,
+          "sha256": "af5ff0cf5c79f782e93dc09c8617ea423d223ba943376257cdd36603db14a059"
+        }
+      ],
+      "html_markers": [],
+      "inline_analysis": [
+        {
+          "markers": []
+        }
+      ]
+    },
+    {
+      "url": "https://gethoy.app/why",
+      "kind": "page",
+      "status": 200,
+      "final_url": "https://gethoy.app/why",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 12097,
+      "sha256": "61e233f580806eff4afe2dd202dc8f7dc9ee614f6283ff9f3b3bc8ab0fb7886b",
+      "truncated": false,
+      "scripts": [
+        {},
+        {
+          "src": "/assets/site.js",
+          "defer": null
+        },
+        {
+          "src": "https://static.cloudflareinsights.com/beacon.min.js",
+          "defer": null
+        }
+      ],
+      "inline_scripts": [
+        {
+          "bytes": 44,
+          "sha256": "a8e845b2ad10315d9112a3709398461f96d913d4a45fa82deb27b229d60fbfe5"
+        }
+      ],
+      "html_markers": [],
+      "inline_analysis": [
+        {
+          "markers": []
+        }
+      ]
+    },
+    {
+      "url": "https://gethoy.app/terms",
+      "kind": "page",
+      "status": 200,
+      "final_url": "https://gethoy.app/terms",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 10197,
+      "sha256": "1605b3c8a9dfe4574122d7faabad0146a18a98cc6dfce9efd139a1bda2280e14",
+      "truncated": false,
+      "scripts": [
+        {},
+        {
+          "src": "/assets/site.js",
+          "defer": null
+        },
+        {
+          "src": "https://static.cloudflareinsights.com/beacon.min.js",
+          "defer": null
+        }
+      ],
+      "inline_scripts": [
+        {
+          "bytes": 44,
+          "sha256": "a8e845b2ad10315d9112a3709398461f96d913d4a45fa82deb27b229d60fbfe5"
+        }
+      ],
+      "html_markers": [],
+      "inline_analysis": [
+        {
+          "markers": []
+        }
+      ]
+    },
+    {
+      "url": "https://gethoy.app/privacy-policy",
+      "kind": "page",
+      "status": 200,
+      "final_url": "https://gethoy.app/terms#privacy",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 10197,
+      "sha256": "1605b3c8a9dfe4574122d7faabad0146a18a98cc6dfce9efd139a1bda2280e14",
+      "truncated": false,
+      "scripts": [
+        {},
+        {
+          "src": "/assets/site.js",
+          "defer": null
+        },
+        {
+          "src": "https://static.cloudflareinsights.com/beacon.min.js",
+          "defer": null
+        }
+      ],
+      "inline_scripts": [
+        {
+          "bytes": 44,
+          "sha256": "a8e845b2ad10315d9112a3709398461f96d913d4a45fa82deb27b229d60fbfe5"
+        }
+      ],
+      "html_markers": [],
+      "inline_analysis": [
+        {
+          "markers": []
+        }
+      ]
+    },
+    {
+      "url": "https://gethoy.app/changelog",
+      "kind": "page",
+      "status": 200,
+      "final_url": "https://gethoy.app/changelog",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 16739,
+      "sha256": "db3c225cacd9c80937ca512cdfa19e54184d09b8451fcd1f0a7e8d2a65d368ae",
+      "truncated": false,
+      "scripts": [
+        {},
+        {
+          "src": "/assets/site.js",
+          "defer": null
+        },
+        {
+          "src": "https://static.cloudflareinsights.com/beacon.min.js",
+          "defer": null
+        }
+      ],
+      "inline_scripts": [
+        {
+          "bytes": 44,
+          "sha256": "a8e845b2ad10315d9112a3709398461f96d913d4a45fa82deb27b229d60fbfe5"
+        }
+      ],
+      "html_markers": [],
+      "inline_analysis": [
+        {
+          "markers": []
+        }
+      ]
+    },
+    {
+      "url": "https://gethoy.app/assets/site.css",
+      "kind": "link",
+      "status": 200,
+      "final_url": "https://gethoy.app/assets/site.css",
+      "content_type": "text/css",
+      "bytes": 30551,
+      "sha256": "0233d13853094c40ff401076a3920e1b0effede42c9a1803138ab1e3ca7d1c84",
+      "truncated": false,
+      "markers": []
+    },
+    {
+      "url": "https://gethoy.app/assets/hoy.css",
+      "kind": "link",
+      "status": 200,
+      "final_url": "https://gethoy.app/assets/hoy.css",
+      "content_type": "text/css",
+      "bytes": 76399,
+      "sha256": "4a0e5b626f28c2cf979c075dd1f3909e0bf9345adc617bd2f3d8557b519bea46",
+      "truncated": false,
+      "markers": []
+    },
+    {
+      "url": "https://gethoy.app/assets/site.js",
+      "kind": "script",
+      "status": 200,
+      "final_url": "https://gethoy.app/assets/site.js",
+      "content_type": "text/javascript",
+      "bytes": 2033,
+      "sha256": "b7c6057009a55d175e74fe89993e5b0521fe48c8c8f1913fb038d43105675eae",
+      "truncated": false,
+      "markers": []
+    },
+    {
+      "url": "https://gethoy.app/assets/face.js",
+      "kind": "script",
+      "status": 200,
+      "final_url": "https://gethoy.app/assets/face.js",
+      "content_type": "text/javascript",
+      "bytes": 22994,
+      "sha256": "4afd86178e23dd622d0acbda1ea8e908221fa882a2339fab3646f40cfb5a65a3",
+      "truncated": false,
+      "markers": []
+    },
+    {
+      "url": "https://gethoy.app/assets/field.js",
+      "kind": "script",
+      "status": 200,
+      "final_url": "https://gethoy.app/assets/field.js",
+      "content_type": "text/javascript",
+      "bytes": 17883,
+      "sha256": "96039a8aaf43c326965ac840056d0d18fee4eedb9f83c199543b4e511f0acb24",
+      "truncated": false,
+      "markers": []
+    },
+    {
+      "url": "https://gethoy.app/assets/hoy.js",
+      "kind": "script",
+      "status": 200,
+      "final_url": "https://gethoy.app/assets/hoy.js",
+      "content_type": "text/javascript",
+      "bytes": 105929,
+      "sha256": "d4e163fca217266411effb80979e0be322e165cff2f1df51c0aaab00fa253786",
+      "truncated": false,
+      "markers": []
+    },
+    {
+      "url": "https://gethoy.app/assets/site.css.map",
+      "kind": "map-adjacent",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gethoy.app/assets/hoy.css.map",
+      "kind": "map-adjacent",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gethoy.app/assets/site.js.map",
+      "kind": "map-adjacent",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gethoy.app/assets/face.js.map",
+      "kind": "map-adjacent",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gethoy.app/assets/field.js.map",
+      "kind": "map-adjacent",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://gethoy.app/assets/hoy.js.map",
+      "kind": "map-adjacent",
+      "status": 404,
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "edges": [
+    {
+      "parent": "https://gethoy.app/?ref=onepagelove",
+      "child": "https://gethoy.app/assets/site.css",
+      "kind": "link"
+    },
+    {
+      "parent": "https://gethoy.app/?ref=onepagelove",
+      "child": "https://gethoy.app/assets/hoy.css",
+      "kind": "link"
+    },
+    {
+      "parent": "https://gethoy.app/?ref=onepagelove",
+      "child": "https://gethoy.app/assets/site.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/?ref=onepagelove",
+      "child": "https://gethoy.app/assets/face.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/?ref=onepagelove",
+      "child": "https://gethoy.app/assets/field.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/?ref=onepagelove",
+      "child": "https://gethoy.app/assets/hoy.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/?ref=onepagelove",
+      "child": "https://static.cloudflareinsights.com/beacon.min.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/why",
+      "child": "https://gethoy.app/assets/site.css",
+      "kind": "link"
+    },
+    {
+      "parent": "https://gethoy.app/why",
+      "child": "https://gethoy.app/assets/site.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/why",
+      "child": "https://static.cloudflareinsights.com/beacon.min.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/terms",
+      "child": "https://gethoy.app/assets/site.css",
+      "kind": "link"
+    },
+    {
+      "parent": "https://gethoy.app/terms",
+      "child": "https://gethoy.app/assets/site.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/terms",
+      "child": "https://static.cloudflareinsights.com/beacon.min.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/terms#privacy",
+      "child": "https://gethoy.app/assets/site.css",
+      "kind": "link"
+    },
+    {
+      "parent": "https://gethoy.app/terms#privacy",
+      "child": "https://gethoy.app/assets/site.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/terms#privacy",
+      "child": "https://static.cloudflareinsights.com/beacon.min.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/changelog",
+      "child": "https://gethoy.app/assets/site.css",
+      "kind": "link"
+    },
+    {
+      "parent": "https://gethoy.app/changelog",
+      "child": "https://gethoy.app/assets/site.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/changelog",
+      "child": "https://static.cloudflareinsights.com/beacon.min.js",
+      "kind": "script"
+    },
+    {
+      "parent": "https://gethoy.app/assets/site.css",
+      "child": "https://gethoy.app/assets/site.css.map",
+      "kind": "map-adjacent"
+    },
+    {
+      "parent": "https://gethoy.app/assets/hoy.css",
+      "child": "https://gethoy.app/assets/hoy.css.map",
+      "kind": "map-adjacent"
+    },
+    {
+      "parent": "https://gethoy.app/assets/site.js",
+      "child": "https://gethoy.app/assets/site.js.map",
+      "kind": "map-adjacent"
+    },
+    {
+      "parent": "https://gethoy.app/assets/face.js",
+      "child": "https://gethoy.app/assets/face.js.map",
+      "kind": "map-adjacent"
+    },
+    {
+      "parent": "https://gethoy.app/assets/field.js",
+      "child": "https://gethoy.app/assets/field.js.map",
+      "kind": "map-adjacent"
+    },
+    {
+      "parent": "https://gethoy.app/assets/hoy.js",
+      "child": "https://gethoy.app/assets/hoy.js.map",
+      "kind": "map-adjacent"
+    }
+  ]
+}
