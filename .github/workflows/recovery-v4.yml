@@ -21,10 +21,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-save --ignore-scripts --no-audit --no-fund typescript@5.9.3
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund typescript@5.9.3 acorn@8.15.0 eslint-scope@8.4.0
       - run: npx tsc --noEmit --strict --target ES2022 --module ESNext --moduleResolution Bundler --allowImportingTsExtensions --lib ES2022,DOM prototype/src/engines/accepted/index.ts prototype/src/engines/lab/v4/geometry.ts prototype/src/engines/lab/v4/timeline.ts prototype/src/engines/lab/v4/prng.ts
       - run: node --experimental-strip-types scripts/v4/source-preflight.mjs
       - run: node --experimental-strip-types scripts/v4/replay.mjs
+      - run: node --experimental-strip-types scripts/v4/local-oracle.mjs --fixture
       - run: cd prototype && npm install --ignore-scripts --no-audit --no-fund && npm test && npm run build
       - uses: actions/upload-artifact@v4
         if: always()
