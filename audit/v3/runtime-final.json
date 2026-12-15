@@ -1,0 +1,3938 @@
+{
+  "runtime": [
+    {
+      "width": 1440,
+      "reduced": true,
+      "forcedCpu": false,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 857,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 1715,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 2572,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 3429,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "forcedCpu": true,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 857,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 1715,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 2572,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 3429,
+          "scrollHeight": 4329,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "forcedCpu": false,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                438.04,
+                288.9,
+                563.92,
+                288.52
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                438.04,
+                288.9,
+                563.92,
+                275.39
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 4432,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                712.4,
+                290.12,
+                43.94,
+                43.94
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                429.32,
+                290.12,
+                581.36,
+                283.91
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 8863,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                712.76,
+                268.23,
+                41.85,
+                41.85
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                443.17,
+                268.23,
+                553.67,
+                270.38
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 13295,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                356,
+                -1193.16,
+                715.52,
+                972.79
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                356,
+                -1193.16,
+                715.52,
+                349.42
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 17726,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                356,
+                -5624.16,
+                715.52,
+                972.79
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                356,
+                -5624.16,
+                715.52,
+                349.42
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "forcedCpu": true,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                438.04,
+                288.9,
+                563.92,
+                288.52
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                438.04,
+                288.9,
+                563.92,
+                275.39
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 4432,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                712.4,
+                290.12,
+                43.94,
+                43.94
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                429.32,
+                290.12,
+                581.36,
+                283.91
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 8863,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                712.76,
+                268.23,
+                41.85,
+                41.85
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                443.17,
+                268.23,
+                553.67,
+                270.38
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 13295,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                356,
+                -1193.16,
+                715.52,
+                972.79
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                356,
+                -1193.16,
+                715.52,
+                349.42
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 17726,
+          "scrollHeight": 18626,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                356,
+                -5624.16,
+                715.52,
+                972.79
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                356,
+                -5624.16,
+                715.52,
+                349.42
+              ],
+              "width": 581,
+              "height": 284,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "forcedCpu": false,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 791,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 1583,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 2374,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 3165,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "forcedCpu": true,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 791,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 1583,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 2374,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 3165,
+          "scrollHeight": 4009,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "block"
+            }
+          ],
+          "contexts": [],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "forcedCpu": false,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                19.43,
+                299.02,
+                351.13,
+                179.65
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                19.43,
+                299.02,
+                351.12,
+                171.48
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 4146,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                190.26,
+                299.78,
+                27.36,
+                27.36
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                14,
+                299.78,
+                361.98,
+                176.78
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 8291,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                60.61,
+                106.18,
+                273.51,
+                137.28
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                13.95,
+                106.18,
+                362.09,
+                176.83
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 12437,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                17.39,
+                -876.9,
+                356.73,
+                609.45
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                2.58,
+                -876.9,
+                384.83,
+                187.94
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 16582,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                2.58,
+                -5021.9,
+                384.83,
+                622
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                2.58,
+                -5021.9,
+                384.83,
+                187.94
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "webgl",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "forcedCpu": true,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                19.43,
+                299.02,
+                351.13,
+                179.65
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                19.43,
+                299.02,
+                351.12,
+                171.48
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 4146,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                190.26,
+                299.78,
+                27.36,
+                27.36
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                14,
+                299.78,
+                361.98,
+                176.78
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 8291,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                190.26,
+                294.12,
+                27.36,
+                27.36
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                14,
+                294.12,
+                361.98,
+                176.78
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 12437,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                20.81,
+                -876.9,
+                350.22,
+                606.55
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                2.58,
+                -876.9,
+                384.83,
+                187.94
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        },
+        {
+          "y": 16582,
+          "scrollHeight": 17426,
+          "scrollWidth": 390,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                2.58,
+                -5021.9,
+                384.83,
+                622
+              ],
+              "width": 64,
+              "height": 64,
+              "context": "2d",
+              "display": "block"
+            },
+            {
+              "id": "",
+              "rect": [
+                2.58,
+                -5021.9,
+                384.83,
+                187.94
+              ],
+              "width": 362,
+              "height": 177,
+              "context": "2d",
+              "display": "block"
+            }
+          ],
+          "contexts": [
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "webgl",
+              "success": false,
+              "forced": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            },
+            {
+              "type": "2d",
+              "success": true
+            }
+          ],
+          "face": [
+            {
+              "key": "letter",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "palette",
+              "type": "object",
+              "arity": null
+            },
+            {
+              "key": "blink",
+              "type": "function",
+              "arity": 0
+            },
+            {
+              "key": "face",
+              "type": "function",
+              "arity": 1
+            },
+            {
+              "key": "moves",
+              "type": "function",
+              "arity": 2
+            },
+            {
+              "key": "ink",
+              "type": "string",
+              "arity": null
+            },
+            {
+              "key": "smallBelow",
+              "type": "number",
+              "arity": null
+            }
+          ],
+          "field": [
+            {
+              "key": "mount",
+              "type": "function",
+              "arity": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/",
+      "status": 200,
+      "final": "/",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/why",
+      "status": 200,
+      "final": "/why",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/terms",
+      "status": 200,
+      "final": "/terms",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/privacy-policy",
+      "status": 200,
+      "final": "/terms#privacy",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/changelog",
+      "status": 200,
+      "final": "/changelog",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/",
+      "status": 200,
+      "next": true,
+      "prev": true,
+      "reset": true,
+      "reducedStable": true,
+      "final": "/",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/why",
+      "status": 200,
+      "final": "/why",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/terms",
+      "status": 200,
+      "final": "/terms",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/privacy-policy",
+      "status": 200,
+      "final": "/terms#privacy",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/changelog",
+      "status": 200,
+      "final": "/changelog",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/",
+      "status": 200,
+      "final": "/",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/why",
+      "status": 200,
+      "final": "/why",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/terms",
+      "status": 200,
+      "final": "/terms",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/privacy-policy",
+      "status": 200,
+      "final": "/terms#privacy",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/changelog",
+      "status": 200,
+      "final": "/changelog",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/",
+      "status": 200,
+      "next": true,
+      "prev": true,
+      "reset": true,
+      "reducedStable": true,
+      "final": "/",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/why",
+      "status": 200,
+      "final": "/why",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/terms",
+      "status": 200,
+      "final": "/terms",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/privacy-policy",
+      "status": 200,
+      "final": "/terms#privacy",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/changelog",
+      "status": 200,
+      "final": "/changelog",
+      "errors": [],
+      "pass": true
+    }
+  ],
+  "lab": [
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "gpu",
+      "cpuMode": "cpu",
+      "pixelDiff": 0,
+      "pixelTotal": 12288,
+      "faceDeterministic": true,
+      "faceDistinct": true,
+      "blinkReduced": true,
+      "blinkCloses": true,
+      "springError": 4.0188232097726484e-7,
+      "camera": {
+        "x": 6,
+        "y": 8
+      },
+      "track": 5,
+      "rafStopped": true,
+      "reducedFrames": 1,
+      "contextRecovery": "RESTORED",
+      "lostToCpu": true,
+      "contextCounts": {
+        "lost": 1,
+        "restored": 1
+      },
+      "cleaned": true,
+      "repeatClean": true,
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "gpu",
+      "cpuMode": "cpu",
+      "pixelDiff": 0,
+      "pixelTotal": 12288,
+      "faceDeterministic": true,
+      "faceDistinct": true,
+      "blinkReduced": true,
+      "blinkCloses": true,
+      "springError": 4.0188232097726484e-7,
+      "camera": {
+        "x": 6,
+        "y": 8
+      },
+      "track": 5,
+      "rafStopped": true,
+      "reducedFrames": 1,
+      "contextRecovery": "RESTORED",
+      "lostToCpu": true,
+      "contextCounts": {
+        "lost": 1,
+        "restored": 1
+      },
+      "cleaned": true,
+      "repeatClean": true,
+      "errors": [],
+      "pass": true
+    }
+  ]
+}

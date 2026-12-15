@@ -10,8 +10,8 @@ const callable=new Set(['fnv','saturate','smoothstep','seg','clamp','lerp','smoo
 const results=[], structures=[];
 const fn=n=>['FunctionDeclaration','FunctionExpression','ArrowFunctionExpression'].includes(n?.type);
 const walk=(n,cb,p=null)=>{if(!n||typeof n!=='object')return;if(Array.isArray(n)){n.forEach(x=>walk(x,cb,p));return;}if(!n.type)return;cb(n,p);for(const [k,v] of Object.entries(n))if(!['start','end','loc','range'].includes(k))walk(v,cb,n)};
-const encode=v=>typeof v==='bigint'?{bigint:String(v)}:v;
-const same=(a,b)=>typeof a==='bigint'||typeof b==='bigint'?a===b:typeof a==='number'&&typeof b==='number'?Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(a)):a===b;
+const encode=v=>typeof v==='bigint'?{bigint:String(v)}:typeof v==='number'&&!Number.isFinite(v)?{number:String(v)}:v;
+const same=(a,b)=>typeof a==='bigint'||typeof b==='bigint'?a===b:typeof a==='number'&&typeof b==='number'?(Object.is(a,b)||Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(a))):a===b;
 for(const input of baseline.resources.filter(r=>r.kind==='script'&&r.status===200)){
  const response=await fetch(input.url,{redirect:'error',signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('HTTP '+response.status);
  const bytes=Buffer.from(await response.arrayBuffer());if(sha(bytes)!==input.sha256)throw Error('baseline changed '+input.url);
@@ -51,6 +51,7 @@ for(const input of baseline.resources.filter(r=>r.kind==='script'&&r.status===20
    }
    if(n.type==='UpdateExpression'&&n.argument.type==='Identifier'){const b=refs.get(n.argument);if(!env.has(b))throw Error('nonlocal update');const old=env.get(b),v=old+(n.operator==='++'?1:-1);env.set(b,v);return n.prefix?v:old}
    if(n.type==='MemberExpression'&&!n.computed&&n.property.name==='length'){const a=expr(n.object,env);if(typeof a==='string')return a.length}
+   if(n.type==='NewExpression'&&n.callee.type==='Identifier'&&n.callee.name==='TextEncoder'&&!refs.get(n.callee)&&n.arguments.length===0)return new TextEncoder();
    if(n.type==='CallExpression'){
     const args=n.arguments.map(a=>expr(a,env));const c=n.callee;
     if(c.type==='Identifier'){
@@ -65,7 +66,7 @@ for(const input of baseline.resources.filter(r=>r.kind==='script'&&r.status===20
       if(c.object.name==='Math'&&Object.hasOwn(math,prop))return math[prop](...args);
       if(c.object.name==='BigInt'&&prop==='asUintN'&&args[0]>=0&&args[0]<=128)return BigInt.asUintN(...args);
      }
-     const value=expr(c.object,env);if(typeof value==='string'&&['charCodeAt','codePointAt'].includes(prop))return value[prop](...args);
+     const value=expr(c.object,env);if(typeof value==='string'&&['charCodeAt','codePointAt'].includes(prop))return value[prop](...args);if(value instanceof TextEncoder&&prop==='encode'&&typeof args[0]==='string'&&args[0].length<=128)return value.encode(args[0]);
     }
    }
    throw Error('unsupported '+n.type)
@@ -79,7 +80,7 @@ for(const input of baseline.resources.filter(r=>r.kind==='script'&&r.status===20
    if(n.type==='ExpressionStatement'){expr(n.expression,env);return}
    if(n.type==='IfStatement'){if(expr(n.test,env))return stmt(n.consequent,env);if(n.alternate)return stmt(n.alternate,env);return}
    if(n.type==='ForOfStatement'&&n.left.type==='VariableDeclaration'&&n.left.declarations.length===1){
-    const v=expr(n.right,env);if(typeof v!=='string'||v.length>128)throw Error('unsupported iterable');
+    const v=expr(n.right,env);if((typeof v!=='string'&&!(v instanceof Uint8Array))||v.length>512)throw Error('unsupported iterable');
     const b=declarations.get(n.left.declarations[0].id);for(const ch of v){env.set(b,ch);const r=stmt(n.body,env);if(r?.returned)return r}return
    }
    if(n.type==='ForStatement'){if(n.init?.type==='VariableDeclaration')declare(n.init,env);else if(n.init)expr(n.init,env);for(let i=0;i<256;i++){if(n.test&&!expr(n.test,env))return;const r=stmt(n.body,env);if(r?.returned)return r;if(n.update)expr(n.update,env)}throw Error('loop cap')}
@@ -91,7 +92,7 @@ for(const input of baseline.resources.filter(r=>r.kind==='script'&&r.status===20
   if(name==='fnv')inputs=['','a','abc','HOY','Toshkent','é','😀','a😀b','123','Z'].map(s=>[s]);
   else if(node.params.length>=1&&node.params.length<=3){inputs=[[]];for(const p of node.params)inputs=inputs.flatMap(a=>grid.map(x=>[...a,x]))}else{results.push({...entry,status:'HOLD',reason:'arity'});continue}
   const samples=[];let rejected=0,reason=null;
-  for(const a of inputs){budget=0;try{const value=invoke(node,a);if((typeof value==='number'&&Number.isFinite(value))||typeof value==='bigint'||typeof value==='string')samples.push({args:a,value});else rejected++}catch(e){rejected++;reason=String(e.message);}}
+  for(const a of inputs){budget=0;try{const value=invoke(node,a);if(typeof value==='number'||typeof value==='bigint'||typeof value==='string')samples.push({args:a,value});else rejected++}catch(e){rejected++;reason=String(e.message);}}
   const comparisons=(candidates[name]||[]).map(c=>{let matches=0;const mismatch=[];for(const s of samples){let actual;try{actual=c.fn(...s.args)}catch{}if(same(s.value,actual))matches++;else if(mismatch.length<3)mismatch.push({args:s.args,expected:encode(s.value),actual:encode(actual)})}return {candidate:c.id,matches,total:samples.length,status:samples.length===inputs.length&&matches===samples.length?'PASS_SAMPLED':'HOLD',mismatch}});
   results.push({...entry,status:comparisons.some(c=>c.status==='PASS_SAMPLED')?'PASS_SAMPLED':'HOLD',attempted:inputs.length,valid:samples.length,rejected,reason,comparisons,examples:samples.slice(0,10).map(s=>({...s,value:encode(s.value)}))});
  }
