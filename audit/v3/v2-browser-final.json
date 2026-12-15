@@ -1,0 +1,808 @@
+[
+  {
+    "target": "original",
+    "width": 1440,
+    "path": "/",
+    "status": 200,
+    "final": "/",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 4329,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 857,
+        "scrollHeight": 4329,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 1715,
+        "scrollHeight": 4329,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 2572,
+        "scrollHeight": 4329,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 3429,
+        "scrollHeight": 4329,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 22
+  },
+  {
+    "target": "original",
+    "width": 1440,
+    "path": "/why",
+    "status": 200,
+    "final": "/why",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 1429,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 6,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 3
+  },
+  {
+    "target": "original",
+    "width": 1440,
+    "path": "/terms",
+    "status": 200,
+    "final": "/terms",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 2012,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 3,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 3
+  },
+  {
+    "target": "original",
+    "width": 1440,
+    "path": "/privacy-policy",
+    "status": 200,
+    "final": "/terms#privacy",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 2012,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 3,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 4
+  },
+  {
+    "target": "original",
+    "width": 1440,
+    "path": "/changelog",
+    "status": 200,
+    "final": "/changelog",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 1550,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 3,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 3
+  },
+  {
+    "target": "original",
+    "width": 390,
+    "path": "/",
+    "status": 200,
+    "final": "/",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 4009,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 791,
+        "scrollHeight": 4009,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 1583,
+        "scrollHeight": 4009,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 2374,
+        "scrollHeight": 4009,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      },
+      {
+        "y": 3165,
+        "scrollHeight": 4009,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 2,
+        "svg": 44,
+        "sections": 4,
+        "headings": 1,
+        "globals": {
+          "face": "object",
+          "field": "object"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 22
+  },
+  {
+    "target": "original",
+    "width": 390,
+    "path": "/why",
+    "status": 200,
+    "final": "/why",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 1594,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 6,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 3
+  },
+  {
+    "target": "original",
+    "width": 390,
+    "path": "/terms",
+    "status": 200,
+    "final": "/terms",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 2566,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 3,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 3
+  },
+  {
+    "target": "original",
+    "width": 390,
+    "path": "/privacy-policy",
+    "status": 200,
+    "final": "/terms#privacy",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 2566,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 3,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 4
+  },
+  {
+    "target": "original",
+    "width": 390,
+    "path": "/changelog",
+    "status": 200,
+    "final": "/changelog",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 1476,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 3,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [
+      "https://static.cloudflareinsights.com"
+    ],
+    "failedCount": 1,
+    "networkCount": 3
+  },
+  {
+    "target": "prototype",
+    "width": 1440,
+    "path": "/",
+    "status": 200,
+    "final": "/",
+    "pass": false,
+    "errors": [],
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Previous', exact: true }).first()\n    - locator resolved to <button>Previous</button>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  ",
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 2492,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 398,
+        "scrollHeight": 2492,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 796,
+        "scrollHeight": 2503,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 1202,
+        "scrollHeight": 2503,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 1603,
+        "scrollHeight": 2503,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 1440,
+    "path": "/why",
+    "status": 200,
+    "final": "/why",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 900,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 1440,
+    "path": "/terms",
+    "status": 200,
+    "final": "/terms",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 900,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 1,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 1440,
+    "path": "/privacy-policy",
+    "status": 200,
+    "final": "/terms#privacy",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 900,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 1,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 1440,
+    "path": "/changelog",
+    "status": 200,
+    "final": "/changelog",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 900,
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 390,
+    "path": "/",
+    "status": 200,
+    "final": "/",
+    "pass": false,
+    "errors": [],
+    "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for getByRole('button', { name: 'Previous', exact: true }).first()\n    - locator resolved to <button>Previous</button>\n  - attempting click action\n    - waiting for element to be visible, enabled and stable\n    - element is not stable\n  ",
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 2185,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 335,
+        "scrollHeight": 2185,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 671,
+        "scrollHeight": 2221,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 1033,
+        "scrollHeight": 2221,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      },
+      {
+        "y": 1377,
+        "scrollHeight": 2221,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 5,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 390,
+    "path": "/why",
+    "status": 200,
+    "final": "/why",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 844,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 390,
+    "path": "/terms",
+    "status": 200,
+    "final": "/terms",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 844,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 1,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 390,
+    "path": "/privacy-policy",
+    "status": 200,
+    "final": "/terms#privacy",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 844,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 1,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  },
+  {
+    "target": "prototype",
+    "width": 390,
+    "path": "/changelog",
+    "status": 200,
+    "final": "/changelog",
+    "pass": true,
+    "errors": [],
+    "samples": [
+      {
+        "y": 0,
+        "scrollHeight": 844,
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "canvas": 0,
+        "svg": 0,
+        "sections": 0,
+        "headings": 1,
+        "globals": {
+          "face": "undefined",
+          "field": "undefined"
+        }
+      }
+    ],
+    "blockedOrigins": [],
+    "failedCount": 0,
+    "networkCount": 4
+  }
+]

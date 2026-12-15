@@ -1,0 +1,38 @@
+name: V3 rendering runtime and lifecycle
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - scripts/v3/**
+      - prototype/**
+      - .github/workflows/recovery-v3.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.58.2 typescript@5.9.3
+      - run: npx playwright install chromium
+      - run: npx tsc --noEmit --strict --target ES2022 --module ESNext --moduleResolution Bundler --allowImportingTsExtensions --lib ES2022,DOM prototype/src/engines/lab/harness.ts
+      - run: cd prototype && npm install --ignore-scripts --no-audit --no-fund && npm test && npm run build
+      - run: |
+          cd prototype
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort >/tmp/hoy-preview.log 2>&1 &
+          npm run dev -- --host 127.0.0.1 --port 4174 --strictPort >/tmp/hoy-lab.log 2>&1 &
+          cd ..
+          for i in $(seq 1 30); do if curl -fsS http://127.0.0.1:4173/ >/dev/null && curl -fsS http://127.0.0.1:4174/lab.html >/dev/null; then break; fi; sleep 1; done
+          node scripts/v3/runtime.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-runtime
+          path: evidence/v3/
