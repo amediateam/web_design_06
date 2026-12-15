@@ -1,0 +1,169 @@
+[
+  {
+    "name": "tick",
+    "file": "face.js",
+    "start": 332,
+    "end": 355,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "tick",
+    "file": "field.js",
+    "start": 347,
+    "end": 353,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "stateAt",
+    "file": "hoy.js",
+    "start": 115,
+    "end": 145,
+    "bodyHash": "cdd961bebff16f198eec299981bc37684260918037d0d667e1774298063a57c7",
+    "params": [
+      "U"
+    ],
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "sampled",
+    "file": "hoy.js",
+    "start": 150,
+    "end": 150,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "spring",
+    "file": "hoy.js",
+    "start": 151,
+    "end": 161,
+    "bodyHash": "b22804db7b0643b11dd15f947669c1467b2704ced7fd7a6d1e547c9ecc0e67d7",
+    "params": [
+      "response",
+      "damping"
+    ],
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "riseTrack",
+    "file": "hoy.js",
+    "start": 624,
+    "end": 634,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "tick",
+    "file": "hoy.js",
+    "start": 721,
+    "end": 721,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "helloTrack",
+    "file": "hoy.js",
+    "start": 881,
+    "end": 892,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "midTrack",
+    "file": "hoy.js",
+    "start": 897,
+    "end": 905,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "camera",
+    "file": "hoy.js",
+    "start": 935,
+    "end": 966,
+    "bodyHash": "a4ae12257eb1901ac32f82647ff4e945b93955fc829077da5feae76b7361fcab",
+    "params": [],
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "landTrack",
+    "file": "hoy.js",
+    "start": 990,
+    "end": 1008,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "fanTrack",
+    "file": "hoy.js",
+    "start": 1019,
+    "end": 1027,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "flyTrack",
+    "file": "hoy.js",
+    "start": 1034,
+    "end": 1071,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "takeTrack",
+    "file": "hoy.js",
+    "start": 1074,
+    "end": 1080,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "noteTrack",
+    "file": "hoy.js",
+    "start": 1084,
+    "end": 1093,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "screenTrack",
+    "file": "hoy.js",
+    "start": 1106,
+    "end": 1122,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "finderTrack",
+    "file": "hoy.js",
+    "start": 1157,
+    "end": 1177,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  },
+  {
+    "name": "frame",
+    "file": "hoy.js",
+    "start": 1253,
+    "end": 1263,
+    "bodyHash": null,
+    "params": null,
+    "gate": "HOLD_ORIGINAL_BEHAVIOR"
+  }
+]

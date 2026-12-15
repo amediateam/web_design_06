@@ -1,0 +1,74 @@
+[
+  {
+    "gate": "V4-01",
+    "subject": "Historical scalar/seed sample replay",
+    "status": "PASS_ARCHIVED",
+    "evidence": "110/110 saved V3 examples; 11 algorithms"
+  },
+  {
+    "gate": "V4-02",
+    "subject": "Refactor consistency",
+    "status": "PASS_CONSISTENCY",
+    "evidence": "13604/13604 candidate-to-candidate matches"
+  },
+  {
+    "gate": "V4-03",
+    "subject": "Original bytes",
+    "status": "HOLD_LOCAL_SOURCE",
+    "evidence": "4/4 missing from CI checkout; SHA256 baseline retained"
+  },
+  {
+    "gate": "V4-04",
+    "subject": "Original draws/palette/face path/eyes/blink",
+    "status": "HOLD",
+    "evidence": "structure hashes only; neutral fixtures are not original"
+  },
+  {
+    "gate": "V4-05",
+    "subject": "Original ring/roundedBox/toLab",
+    "status": "HOLD",
+    "evidence": "local AST interpreter fixture only"
+  },
+  {
+    "gate": "V4-06",
+    "subject": "Original GLSL/uniform transforms",
+    "status": "HOLD",
+    "evidence": "2 hashes, 3 typed uniforms, no source values or original pixels"
+  },
+  {
+    "gate": "V4-07",
+    "subject": "Spring/camera/stateAt/tracks",
+    "status": "HOLD",
+    "evidence": "18 registry entries; no original bodies or state oracle"
+  },
+  {
+    "gate": "V4-08",
+    "subject": "Original timeline geometry archive",
+    "status": "PARTIAL",
+    "evidence": "80 canvas observations, 40 GPU/CPU pairs, 37 exact, 3 divergent"
+  },
+  {
+    "gate": "V4-09",
+    "subject": "Independent fixtures",
+    "status": "PASS_FIXTURE",
+    "evidence": "347 fixture assertions; 9890 synthetic numeric candidate comparisons"
+  },
+  {
+    "gate": "V4-10",
+    "subject": "Original runtime repeatability",
+    "status": "HOLD_HTTP_429",
+    "evidence": "No new production requests"
+  },
+  {
+    "gate": "V4-11",
+    "subject": "TypeScript & Vite & existing unit tests",
+    "status": "PASS",
+    "evidence": "GitHub Actions 49485209447"
+  },
+  {
+    "gate": "V4-12",
+    "subject": "Original visual parity and deployment",
+    "status": "NOT_RUN",
+    "evidence": "No public deployment"
+  }
+]

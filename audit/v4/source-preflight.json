@@ -1,0 +1,26 @@
+{
+  "status": "HOLD_LOCAL_SOURCE",
+  "productionRequests": 0,
+  "rows": [
+    {
+      "file": "site.js",
+      "expected": "b7c6057009a55d175e74fe89993e5b0521fe48c8c8f1913fb038d43105675eae",
+      "status": "MISSING"
+    },
+    {
+      "file": "face.js",
+      "expected": "4afd86178e23dd622d0acbda1ea8e908221fa882a2339fab3646f40cfb5a65a3",
+      "status": "MISSING"
+    },
+    {
+      "file": "field.js",
+      "expected": "96039a8aaf43c326965ac840056d0d18fee4eedb9f83c199543b4e511f0acb24",
+      "status": "MISSING"
+    },
+    {
+      "file": "hoy.js",
+      "expected": "d4e163fca217266411effb80979e0be322e165cff2f1df51c0aaab00fa253786",
+      "status": "MISSING"
+    }
+  ]
+}

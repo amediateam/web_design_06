@@ -1,0 +1,1074 @@
+{
+  "mode": "SYNTHETIC_FIXTURE",
+  "productionRequests": 0,
+  "structures": [
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:71",
+      "name": "draws",
+      "line": 2,
+      "end": 2,
+      "params": [
+        "seed"
+      ],
+      "bodyHash": "47112faf2e2229bbe06a7a5c6f3aaa76223d66e8473d3ff717754b907a1284ce",
+      "nodeKinds": {
+        "BlockStatement": 2,
+        "VariableDeclaration": 2,
+        "VariableDeclarator": 2,
+        "Identifier": 7,
+        "CallExpression": 1,
+        "ReturnStatement": 2,
+        "ArrowFunctionExpression": 1,
+        "ExpressionStatement": 1,
+        "AssignmentExpression": 1,
+        "Literal": 1
+      }
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:166",
+      "name": "roundedBox",
+      "line": 3,
+      "end": 3,
+      "params": [
+        "px",
+        "py",
+        "ex",
+        "ey",
+        "r"
+      ],
+      "bodyHash": "a0db9d39ba55517ad36dc30b0051251ff7898ac85291f94592abc04651d64efb",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 2,
+        "Identifier": 27,
+        "BinaryExpression": 6,
+        "CallExpression": 7,
+        "MemberExpression": 7,
+        "ReturnStatement": 1,
+        "Literal": 3
+      }
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:323",
+      "name": "saturate",
+      "line": 4,
+      "end": 4,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "c980ff315332a648849e209c7491ddae355fca33c0fe4a26c0a302a8bbaa2493",
+      "nodeKinds": {
+        "CallExpression": 2,
+        "MemberExpression": 2,
+        "Identifier": 5,
+        "Literal": 2
+      }
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:370",
+      "name": "smoothstep",
+      "line": 5,
+      "end": 5,
+      "params": [
+        "a",
+        "b",
+        "x"
+      ],
+      "bodyHash": "06010b5efd91df541d19c32d9e89b3c1ffe33adf784b82d8cab6622a247749a6",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 1,
+        "Identifier": 9,
+        "CallExpression": 1,
+        "BinaryExpression": 7,
+        "ReturnStatement": 1,
+        "Literal": 2
+      }
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:443",
+      "name": "ring",
+      "line": 6,
+      "end": 6,
+      "params": [
+        "d",
+        "front",
+        "width"
+      ],
+      "bodyHash": "f8ba028160d2424c3ca5ff0e9005ff6ba75074d2f071cab1ac5bb99e25429f95",
+      "nodeKinds": {
+        "ConditionalExpression": 1,
+        "BinaryExpression": 3,
+        "Identifier": 7,
+        "Literal": 4,
+        "CallExpression": 2,
+        "MemberExpression": 1
+      }
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:523",
+      "name": "toLab",
+      "line": 7,
+      "end": 7,
+      "params": [
+        "r",
+        "g",
+        "b"
+      ],
+      "bodyHash": "6546bb2af760bfd3ed026d184a31108e9b3fee7e90c763330723954e176460b3",
+      "nodeKinds": {
+        "ArrayExpression": 1,
+        "BinaryExpression": 3,
+        "Identifier": 6
+      }
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:629",
+      "name": "toLinear",
+      "line": 9,
+      "end": 9,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "8880a1896fe9c3f3d2de3b48c14d6bf29ffa9c7ad2f868298130b9917981d9d9",
+      "nodeKinds": {
+        "CallExpression": 1,
+        "Identifier": 1,
+        "Literal": 1
+      }
+    }
+  ],
+  "results": [
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:71",
+      "name": "draws",
+      "line": 2,
+      "end": 2,
+      "params": [
+        "seed"
+      ],
+      "bodyHash": "47112faf2e2229bbe06a7a5c6f3aaa76223d66e8473d3ff717754b907a1284ce",
+      "nodeKinds": {
+        "BlockStatement": 2,
+        "VariableDeclaration": 2,
+        "VariableDeclarator": 2,
+        "Identifier": 7,
+        "CallExpression": 1,
+        "ReturnStatement": 2,
+        "ArrowFunctionExpression": 1,
+        "ExpressionStatement": 1,
+        "AssignmentExpression": 1,
+        "Literal": 1
+      },
+      "status": "HOLD",
+      "attempted": 5,
+      "valid": 5,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [],
+      "examples": [
+        {
+          "args": [
+            {
+              "bigint": "0"
+            }
+          ],
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "args": [
+            {
+              "bigint": "1"
+            }
+          ],
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "args": [
+            {
+              "bigint": "14695981039346656037"
+            }
+          ],
+          "value": [
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000,
+            14695981039346655000
+          ]
+        },
+        {
+          "args": [
+            {
+              "bigint": "16654208175385433931"
+            }
+          ],
+          "value": [
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000,
+            16654208175385434000
+          ]
+        },
+        {
+          "args": [
+            {
+              "bigint": "18446744073709551615"
+            }
+          ],
+          "value": [
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000,
+            18446744073709552000
+          ]
+        }
+      ]
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:166",
+      "name": "roundedBox",
+      "line": 3,
+      "end": 3,
+      "params": [
+        "px",
+        "py",
+        "ex",
+        "ey",
+        "r"
+      ],
+      "bodyHash": "a0db9d39ba55517ad36dc30b0051251ff7898ac85291f94592abc04651d64efb",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 2,
+        "Identifier": 27,
+        "BinaryExpression": 6,
+        "CallExpression": 7,
+        "MemberExpression": 7,
+        "ReturnStatement": 1,
+        "Literal": 3
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 3125,
+      "valid": 3125,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "neutral-rounded-box",
+          "matches": 3125,
+          "total": 3125,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            -2,
+            -2
+          ],
+          "value": 4.82842712474619
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            -2,
+            0
+          ],
+          "value": 5.656854249492381
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            -2,
+            0.5
+          ],
+          "value": 5.8639610306789285
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            -2,
+            2
+          ],
+          "value": 6.485281374238571
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            -2,
+            8
+          ],
+          "value": 8.970562748477143
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            0,
+            -2
+          ],
+          "value": 4
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            0,
+            0
+          ],
+          "value": 4.47213595499958
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            0,
+            0.5
+          ],
+          "value": 4.6478150704935
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            0,
+            2
+          ],
+          "value": 5.211102550927979
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -2,
+            0,
+            8
+          ],
+          "value": 7.6204993518133115
+        }
+      ]
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:323",
+      "name": "saturate",
+      "line": 4,
+      "end": 4,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "c980ff315332a648849e209c7491ddae355fca33c0fe4a26c0a302a8bbaa2493",
+      "nodeKinds": {
+        "CallExpression": 2,
+        "MemberExpression": 2,
+        "Identifier": 5,
+        "Literal": 2
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 15,
+      "valid": 15,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "v2",
+          "matches": 15,
+          "total": 15,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -1
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -0.25
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0.0031308
+          ],
+          "value": 0.0031308
+        },
+        {
+          "args": [
+            0.04045
+          ],
+          "value": 0.04045
+        },
+        {
+          "args": [
+            0.125
+          ],
+          "value": 0.125
+        },
+        {
+          "args": [
+            0.25
+          ],
+          "value": 0.25
+        },
+        {
+          "args": [
+            0.5
+          ],
+          "value": 0.5
+        },
+        {
+          "args": [
+            0.75
+          ],
+          "value": 0.75
+        }
+      ]
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:370",
+      "name": "smoothstep",
+      "line": 5,
+      "end": 5,
+      "params": [
+        "a",
+        "b",
+        "x"
+      ],
+      "bodyHash": "06010b5efd91df541d19c32d9e89b3c1ffe33adf784b82d8cab6622a247749a6",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 1,
+        "Identifier": 9,
+        "CallExpression": 1,
+        "BinaryExpression": 7,
+        "ReturnStatement": 1,
+        "Literal": 2
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 3375,
+      "valid": 3375,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "cubic-clamped-unit",
+          "matches": 635,
+          "total": 3375,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2,
+                -2,
+                -2
+              ],
+              "expected": {
+                "number": "NaN"
+              },
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -1
+              ],
+              "expected": 1,
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -0.25
+              ],
+              "expected": 1,
+              "actual": 0
+            }
+          ]
+        },
+        {
+          "candidate": "cubic-unit",
+          "matches": 160,
+          "total": 3375,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2,
+                -2,
+                -2
+              ],
+              "expected": {
+                "number": "NaN"
+              },
+              "actual": 28
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -1
+              ],
+              "expected": 1,
+              "actual": 28
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -0.25
+              ],
+              "expected": 1,
+              "actual": 28
+            }
+          ]
+        },
+        {
+          "candidate": "edge-a-b-x",
+          "matches": 3375,
+          "total": 3375,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        },
+        {
+          "candidate": "edge-x-a-b",
+          "matches": 225,
+          "total": 3375,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2,
+                -2,
+                -1
+              ],
+              "expected": 1,
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -0.25
+              ],
+              "expected": 1,
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                0
+              ],
+              "expected": 1,
+              "actual": 0
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2
+          ],
+          "value": {
+            "number": "NaN"
+          }
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -1
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -0.25
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.0031308
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.04045
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.125
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.25
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.5
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.75
+          ],
+          "value": 1
+        }
+      ]
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:443",
+      "name": "ring",
+      "line": 6,
+      "end": 6,
+      "params": [
+        "d",
+        "front",
+        "width"
+      ],
+      "bodyHash": "f8ba028160d2424c3ca5ff0e9005ff6ba75074d2f071cab1ac5bb99e25429f95",
+      "nodeKinds": {
+        "ConditionalExpression": 1,
+        "BinaryExpression": 3,
+        "Identifier": 7,
+        "Literal": 4,
+        "CallExpression": 2,
+        "MemberExpression": 1
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 3375,
+      "valid": 3375,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "neutral-ring",
+          "matches": 3375,
+          "total": 3375,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -1
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -0.25
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.0031308
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.04045
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.125
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.25
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.5
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.75
+          ],
+          "value": 1
+        }
+      ]
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:523",
+      "name": "toLab",
+      "line": 7,
+      "end": 7,
+      "params": [
+        "r",
+        "g",
+        "b"
+      ],
+      "bodyHash": "6546bb2af760bfd3ed026d184a31108e9b3fee7e90c763330723954e176460b3",
+      "nodeKinds": {
+        "ArrayExpression": 1,
+        "BinaryExpression": 3,
+        "Identifier": 6
+      },
+      "status": "HOLD",
+      "attempted": 3375,
+      "valid": 3375,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2
+          ],
+          "value": [
+            -4,
+            0,
+            0
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -1
+          ],
+          "value": [
+            -4,
+            1,
+            -1
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -0.25
+          ],
+          "value": [
+            -4,
+            1.75,
+            -1.75
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0
+          ],
+          "value": [
+            -4,
+            2,
+            -2
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.0031308
+          ],
+          "value": [
+            -4,
+            2.0031308,
+            -2.0031308
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.04045
+          ],
+          "value": [
+            -4,
+            2.04045,
+            -2.04045
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.125
+          ],
+          "value": [
+            -4,
+            2.125,
+            -2.125
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.25
+          ],
+          "value": [
+            -4,
+            2.25,
+            -2.25
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.5
+          ],
+          "value": [
+            -4,
+            2.5,
+            -2.5
+          ]
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.75
+          ],
+          "value": [
+            -4,
+            2.75,
+            -2.75
+          ]
+        }
+      ]
+    },
+    {
+      "file": "fixture.js",
+      "id": "fixture.js:629",
+      "name": "toLinear",
+      "line": 9,
+      "end": 9,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "8880a1896fe9c3f3d2de3b48c14d6bf29ffa9c7ad2f868298130b9917981d9d9",
+      "nodeKinds": {
+        "CallExpression": 1,
+        "Identifier": 1,
+        "Literal": 1
+      },
+      "status": "HOLD",
+      "attempted": 15,
+      "valid": 0,
+      "rejected": 15,
+      "reason": "unsupported CallExpression",
+      "comparisons": [
+        {
+          "candidate": "srgb-unit",
+          "matches": 0,
+          "total": 0,
+          "status": "HOLD",
+          "mismatch": []
+        },
+        {
+          "candidate": "srgb-byte",
+          "matches": 0,
+          "total": 0,
+          "status": "HOLD",
+          "mismatch": []
+        }
+      ],
+      "examples": []
+    }
+  ]
+}
