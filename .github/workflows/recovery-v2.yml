@@ -1,0 +1,53 @@
+name: V2 deep evidence and browser
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - scripts/v2/**
+      - prototype/src/engines/**
+      - .github/workflows/recovery-v2.yml
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund acorn@8.15.0 eslint-scope@8.4.0 postcss@8.5.6 cheerio@1.1.2
+      - run: node scripts/v2/deep-profile.mjs
+      - run: node --experimental-strip-types scripts/v2/compare.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v2-static-evidence
+          path: evidence/v2/
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: cd prototype && npm install --ignore-scripts --no-audit --no-fund && npm test && npm run build
+      - run: |
+          cd prototype
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort > /tmp/hoy-preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4173/ >/dev/null && break; sleep 1; done
+          cd ..
+          node scripts/v2/browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v2-browser-evidence
+          path: evidence/v2/

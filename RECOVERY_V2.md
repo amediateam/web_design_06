@@ -1,0 +1,4 @@
+# HOY V2 — deep evidence intake
+Base: 050707bf324b0d3c28b3e4801f51a4eaba835bdc. V1 files preserved.
+V2 adds lexical scope/binding/reference analysis, static call candidates, shader metadata, lifecycle sites, animation track registry, CSS and HTML asset references, and a restricted arithmetic AST oracle. The oracle does not execute fetched JS. Numeric formulas are independent hypotheses until comparison. Browser job probes original and prototype at 1440x900 and 390x844, with third-party traffic and non-GET/HEAD requests blocked and reduced motion enabled. This is a smoke test, not visual or motion parity.
+Source bodies, shader code, original media and original legal copy are not redistributed to the public repo. Full transcription, exact dynamic call graph, face/field rendering, motion parity and asset rights remain HOLD. Results pending actual Actions evidence.
