@@ -26,12 +26,16 @@ try{
      row.errors=[...errors];row.failed=[...failed];row.blockedOrigins=[...external];row.network=[...network.values()];
      row.pass=row.status===200&&row.errors.length===0&&(path!=='/privacy-policy'||row.final==='/terms#privacy');
      if(target==='prototype'&&path==='/'){
-      await page.getByRole('button',{name:'Next',exact:true}).first().scrollIntoViewIfNeeded();
+      // V3: reduced motion is manual-only. Preserve V2 historical failure in audit/v3.
       const next=page.getByRole('button',{name:'Next',exact:true}).first();
-      // Manual navigation check from any current scene.
       const prev=page.getByRole('button',{name:'Previous',exact:true}).first();
-      if(await prev.isEnabled())await prev.click();else if(await next.isEnabled())await next.click();
-      row.manualControl=await page.getByRole('button',{name:'Follow scroll',exact:true}).count()===1;
+      const reset=page.getByRole('button',{name:'Reset scenes',exact:true}).first();
+      await next.click({timeout:5000});
+      const nextOk=await page.getByText('2 / 8',{exact:true}).count()===1;
+      await prev.click({timeout:5000});
+      const prevOk=await page.getByText('1 / 8',{exact:true}).count()===1;
+      await next.click({timeout:5000});await reset.click({timeout:5000});
+      row.manualControl=nextOk&&prevOk&&await page.getByText('1 / 8',{exact:true}).count()===1;
       row.pass&&=row.manualControl;
      }
     }catch(e){row.pass=false;row.error=String(e.message).slice(0,300)}
