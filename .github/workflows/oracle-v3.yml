@@ -1,0 +1,28 @@
+name: V3 restricted pure-function oracle
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - scripts/oracle-v3/**
+      - .github/workflows/oracle-v3.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  oracle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund acorn@8.15.0 eslint-scope@8.4.0
+      - run: node --experimental-strip-types scripts/oracle-v3/pure.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-pure-oracle
+          path: evidence/v3/pure-oracle.json
