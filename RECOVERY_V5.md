@@ -1,0 +1,2 @@
+# V5 local source intake and timeline investigation
+Base: e320332bbe2102b81da361b7f8fb13ce82955feb. Original source absent from inspected container, repository and targeted library search. 29 Actions artifacts listed; reports only, no separate raw-source archive identified; artifact contents not exhaustively extracted. No original site requests. V5 adds explicit authorized directory/ZIP/direct file intake with SHA-256 gating, metadata-only output, optional staging in a new directory, and historical paired geometry analysis. No original algorithms promoted. CI result pending.

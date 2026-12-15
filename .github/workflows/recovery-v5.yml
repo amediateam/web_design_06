@@ -1,0 +1,41 @@
+name: V5 offline source intake and timeline
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - scripts/v5/**
+      - .github/workflows/recovery-v5.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify historical files unchanged
+        run: |
+          git diff --name-status e320332bbe2102b81da361b7f8fb13ce82955feb HEAD > /tmp/v5-diff
+          cat /tmp/v5-diff
+          if grep -v '^A' /tmp/v5-diff; then exit 1; fi
+          git ls-tree -r --name-only e320332bbe2102b81da361b7f8fb13ce82955feb | wc -l
+      - run: python3 -m unittest discover -s scripts/v5 -p 'test_*.py' -v
+      - run: python3 scripts/v5/intake.py
+      - run: python3 scripts/v5/timeline.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --experimental-strip-types scripts/v4/replay.mjs
+      - run: cd prototype && npm install --ignore-scripts --no-audit --no-fund && npm test && npm run build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v5-offline-metadata
+          path: |
+            evidence/v5/source-intake.json
+            evidence/v5/timeline.json
+            evidence/v4/replay.json
