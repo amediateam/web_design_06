@@ -1,0 +1,2434 @@
+{
+  "run": 49482126696,
+  "job": 152327939808,
+  "artifact": [
+    {
+      "id": 16850679072,
+      "name": "ast-profile"
+    }
+  ],
+  "rows": [
+    {
+      "url": "https://gethoy.app/assets/site.js",
+      "sha256": "b7c6057009a55d175e74fe89993e5b0521fe48c8c8f1913fb038d43105675eae",
+      "baselineMatch": true,
+      "bytes": 2033,
+      "lines": 43,
+      "mode": "script",
+      "functionCount": 9,
+      "functions": [
+        {
+          "name": "$",
+          "scope": "(anonymous)",
+          "start": 5,
+          "end": 5,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "$$",
+          "scope": "(anonymous)",
+          "start": 5,
+          "end": 5,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "on",
+          "scope": "(anonymous)",
+          "start": 6,
+          "end": 6,
+          "params": 4,
+          "async": false
+        },
+        {
+          "name": "float",
+          "scope": "(anonymous)",
+          "start": 11,
+          "end": 11,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "past",
+          "scope": "(anonymous)",
+          "start": 18,
+          "end": 18,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "look",
+          "scope": "(anonymous)",
+          "start": 30,
+          "end": 36,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "soon",
+          "scope": "(anonymous)",
+          "start": 37,
+          "end": 37,
+          "params": 0,
+          "async": false
+        }
+      ],
+      "classes": [],
+      "globals": [],
+      "events": [
+        [
+          "addEventListener:null",
+          1
+        ]
+      ],
+      "calls": [
+        [
+          "on",
+          5
+        ],
+        [
+          "$",
+          3
+        ],
+        [
+          "body.classList.toggle",
+          2
+        ],
+        [
+          "$$",
+          1
+        ],
+        [
+          "b.classList.add",
+          1
+        ],
+        [
+          "c.querySelector",
+          1
+        ],
+        [
+          "c.querySelectorAll",
+          1
+        ],
+        [
+          "el.addEventListener",
+          1
+        ],
+        [
+          "float",
+          1
+        ],
+        [
+          "look",
+          1
+        ],
+        [
+          "matchMedia",
+          1
+        ],
+        [
+          "past",
+          1
+        ],
+        [
+          "removeEventListener",
+          1
+        ],
+        [
+          "requestAnimationFrame",
+          1
+        ],
+        [
+          "title.getBoundingClientRect",
+          1
+        ],
+        [
+          "waiting.classList.add",
+          1
+        ],
+        [
+          "waiting.forEach",
+          1
+        ],
+        [
+          "waiting.getBoundingClientRect",
+          1
+        ],
+        [
+          "waiting.splice",
+          1
+        ]
+      ],
+      "selectors": [],
+      "imports": [],
+      "exports": [],
+      "counts": {
+        "Program": 1,
+        "ExpressionStatement": 15,
+        "CallExpression": 27,
+        "ArrowFunctionExpression": 9,
+        "BlockStatement": 7,
+        "VariableDeclaration": 12,
+        "VariableDeclarator": 14,
+        "Identifier": 111,
+        "MemberExpression": 23,
+        "AssignmentPattern": 2,
+        "ArrayExpression": 1,
+        "SpreadElement": 1,
+        "LogicalExpression": 4,
+        "Literal": 28,
+        "BinaryExpression": 6,
+        "ObjectExpression": 5,
+        "Property": 5,
+        "UnaryExpression": 3,
+        "IfStatement": 4,
+        "AssignmentExpression": 2,
+        "ForStatement": 1,
+        "UpdateExpression": 1
+      }
+    },
+    {
+      "url": "https://gethoy.app/assets/face.js",
+      "sha256": "4afd86178e23dd622d0acbda1ea8e908221fa882a2339fab3646f40cfb5a65a3",
+      "baselineMatch": true,
+      "bytes": 22994,
+      "lines": 378,
+      "mode": "script",
+      "functionCount": 41,
+      "functions": [
+        {
+          "name": "fnv",
+          "scope": "(anonymous)",
+          "start": 58,
+          "end": 62,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "draws",
+          "scope": "(anonymous)",
+          "start": 65,
+          "end": 74,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "chars",
+          "scope": "(anonymous)",
+          "start": 88,
+          "end": 93,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "head",
+          "scope": "(anonymous)",
+          "start": 97,
+          "end": 112,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "resolve",
+          "scope": "(anonymous)",
+          "start": 114,
+          "end": 131,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "type",
+          "scope": "(anonymous)",
+          "start": 152,
+          "end": 165,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "set",
+          "scope": "(anonymous)/type",
+          "start": 157,
+          "end": 157,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "box",
+          "scope": "(anonymous)",
+          "start": 170,
+          "end": 184,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "n",
+          "scope": "(anonymous)",
+          "start": 187,
+          "end": 187,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "at",
+          "scope": "(anonymous)",
+          "start": 188,
+          "end": 188,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "esc",
+          "scope": "(anonymous)",
+          "start": 189,
+          "end": 189,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "fill",
+          "scope": "(anonymous)",
+          "start": 191,
+          "end": 192,
+          "params": 4,
+          "async": false
+        },
+        {
+          "name": "cutTo",
+          "scope": "(anonymous)",
+          "start": 196,
+          "end": 208,
+          "params": 4,
+          "async": false
+        },
+        {
+          "name": "inCircle",
+          "scope": "(anonymous)",
+          "start": 209,
+          "end": 209,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "toCircle",
+          "scope": "(anonymous)",
+          "start": 210,
+          "end": 215,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "alongCircle",
+          "scope": "(anonymous)",
+          "start": 216,
+          "end": 219,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "inSquare",
+          "scope": "(anonymous)",
+          "start": 220,
+          "end": 220,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "toSquare",
+          "scope": "(anonymous)",
+          "start": 221,
+          "end": 221,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "alongSquare",
+          "scope": "(anonymous)",
+          "start": 222,
+          "end": 222,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "features",
+          "scope": "(anonymous)",
+          "start": 224,
+          "end": 243,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "p",
+          "scope": "(anonymous)/features",
+          "start": 226,
+          "end": 226,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "stroke",
+          "scope": "(anonymous)/features",
+          "start": 234,
+          "end": 234,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "eyes",
+          "scope": "(anonymous)",
+          "start": 246,
+          "end": 263,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "pending",
+          "scope": "(anonymous)",
+          "start": 268,
+          "end": 273,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "letter",
+          "scope": "(anonymous)",
+          "start": 275,
+          "end": 289,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "moves",
+          "scope": "(anonymous)",
+          "start": 294,
+          "end": 306,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "lids",
+          "scope": "(anonymous)",
+          "start": 318,
+          "end": 323,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "blink",
+          "scope": "(anonymous)",
+          "start": 325,
+          "end": 362,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "none",
+          "scope": "(anonymous)/blink",
+          "start": 326,
+          "end": 326,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "tick",
+          "scope": "(anonymous)/blink",
+          "start": 332,
+          "end": 355,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "wait",
+          "scope": "(anonymous)/blink",
+          "start": 356,
+          "end": 359,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "face",
+          "scope": "(anonymous)",
+          "start": 368,
+          "end": 372,
+          "params": 1,
+          "async": false
+        }
+      ],
+      "classes": [],
+      "globals": [
+        {
+          "name": "window.HoyFace",
+          "line": 364
+        }
+      ],
+      "events": [],
+      "calls": [
+        [
+          "n",
+          13
+        ],
+        [
+          "next",
+          13
+        ],
+        [
+          "p",
+          9
+        ],
+        [
+          "at",
+          6
+        ],
+        [
+          "BigInt",
+          5
+        ],
+        [
+          "Math.max",
+          5
+        ],
+        [
+          "String",
+          5
+        ],
+        [
+          "draws",
+          4
+        ],
+        [
+          "fill",
+          4
+        ],
+        [
+          "ctx.measureText",
+          3
+        ],
+        [
+          "join",
+          3
+        ],
+        [
+          "map",
+          3
+        ],
+        [
+          "Math.cos",
+          3
+        ],
+        [
+          "Math.sin",
+          3
+        ],
+        [
+          "moves",
+          3
+        ],
+        [
+          "Object.freeze",
+          3
+        ],
+        [
+          "stroke",
+          3
+        ],
+        [
+          "chars",
+          2
+        ],
+        [
+          "cut",
+          2
+        ],
+        [
+          "cutTo",
+          2
+        ],
+        [
+          "esc",
+          2
+        ],
+        [
+          "fnv",
+          2
+        ],
+        [
+          "head",
+          2
+        ],
+        [
+          "letters.map",
+          2
+        ],
+        [
+          "Math.abs",
+          2
+        ],
+        [
+          "Math.atan2",
+          2
+        ],
+        [
+          "Math.floor",
+          2
+        ],
+        [
+          "resolve",
+          2
+        ],
+        [
+          "set",
+          2
+        ],
+        [
+          "wait",
+          2
+        ],
+        [
+          "Array.from",
+          1
+        ],
+        [
+          "BigInt.asUintN",
+          1
+        ],
+        [
+          "boxes.get",
+          1
+        ],
+        [
+          "boxes.set",
+          1
+        ],
+        [
+          "ch.normalize",
+          1
+        ]
+      ],
+      "selectors": [
+        [
+          ".hoy-face-eyes[data-seed]",
+          1
+        ]
+      ],
+      "imports": [],
+      "exports": [],
+      "counts": {
+        "Program": 1,
+        "ExpressionStatement": 44,
+        "CallExpression": 154,
+        "ArrowFunctionExpression": 41,
+        "BlockStatement": 42,
+        "Literal": 530,
+        "VariableDeclaration": 117,
+        "VariableDeclarator": 150,
+        "Identifier": 1025,
+        "BinaryExpression": 223,
+        "ForOfStatement": 5,
+        "MemberExpression": 168,
+        "NewExpression": 4,
+        "AssignmentExpression": 31,
+        "ReturnStatement": 29,
+        "ArrayExpression": 29,
+        "ArrayPattern": 3,
+        "ObjectExpression": 20,
+        "Property": 74,
+        "ConditionalExpression": 31,
+        "LogicalExpression": 21,
+        "UnaryExpression": 34,
+        "SpreadElement": 2,
+        "ForStatement": 3,
+        "UpdateExpression": 3,
+        "AssignmentPattern": 10,
+        "ObjectPattern": 2,
+        "IfStatement": 22,
+        "TemplateLiteral": 29,
+        "TemplateElement": 93,
+        "TryStatement": 2,
+        "CatchClause": 2,
+        "SwitchStatement": 1,
+        "SwitchCase": 4,
+        "BreakStatement": 3,
+        "ContinueStatement": 2
+      }
+    },
+    {
+      "url": "https://gethoy.app/assets/field.js",
+      "sha256": "96039a8aaf43c326965ac840056d0d18fee4eedb9f83c199543b4e511f0acb24",
+      "baselineMatch": true,
+      "bytes": 17883,
+      "lines": 435,
+      "mode": "script",
+      "functionCount": 47,
+      "functions": [
+        {
+          "name": "saturate",
+          "scope": "(anonymous)",
+          "start": 89,
+          "end": 89,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "smoothstep",
+          "scope": "(anonymous)",
+          "start": 90,
+          "end": 90,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "ring",
+          "scope": "(anonymous)",
+          "start": 91,
+          "end": 91,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "roundedBox",
+          "scope": "(anonymous)",
+          "start": 92,
+          "end": 95,
+          "params": 5,
+          "async": false
+        },
+        {
+          "name": "dots",
+          "scope": "(anonymous)",
+          "start": 97,
+          "end": 126,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "link",
+          "scope": "(anonymous)",
+          "start": 131,
+          "end": 143,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "context",
+          "scope": "(anonymous)",
+          "start": 145,
+          "end": 151,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "capable",
+          "scope": "(anonymous)",
+          "start": 156,
+          "end": 168,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "onGPU",
+          "scope": "(anonymous)",
+          "start": 170,
+          "end": 222,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "ready",
+          "scope": "(anonymous)/onGPU",
+          "start": 176,
+          "end": 194,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "lost",
+          "scope": "(anonymous)/onGPU",
+          "start": 199,
+          "end": 199,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "paint",
+          "scope": "(anonymous)/onGPU",
+          "start": 200,
+          "end": 213,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "free",
+          "scope": "(anonymous)/onGPU",
+          "start": 214,
+          "end": 220,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "onCPU",
+          "scope": "(anonymous)",
+          "start": 225,
+          "end": 257,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "ready",
+          "scope": "(anonymous)/onCPU",
+          "start": 229,
+          "end": 229,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "lost",
+          "scope": "(anonymous)/onCPU",
+          "start": 230,
+          "end": 230,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "paint",
+          "scope": "(anonymous)/onCPU",
+          "start": 231,
+          "end": 254,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "free",
+          "scope": "(anonymous)/onCPU",
+          "start": 255,
+          "end": 255,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "inkOf",
+          "scope": "(anonymous)",
+          "start": 260,
+          "end": 278,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "smooth",
+          "scope": "(anonymous)",
+          "start": 282,
+          "end": 301,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "now",
+          "scope": "(anonymous)/smooth",
+          "start": 285,
+          "end": 288,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "moving",
+          "scope": "(anonymous)/smooth",
+          "start": 289,
+          "end": 289,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "target",
+          "scope": "(anonymous)/smooth",
+          "start": 292,
+          "end": 292,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "value",
+          "scope": "(anonymous)/smooth",
+          "start": 293,
+          "end": 293,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "ease",
+          "scope": "(anonymous)/smooth",
+          "start": 294,
+          "end": 298,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "jump",
+          "scope": "(anonymous)/smooth",
+          "start": 299,
+          "end": 299,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "seconds",
+          "scope": "(anonymous)",
+          "start": 303,
+          "end": 303,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "mount",
+          "scope": "(anonymous)",
+          "start": 306,
+          "end": 431,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "pingTarget",
+          "scope": "(anonymous)/mount",
+          "start": 327,
+          "end": 327,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "draw",
+          "scope": "(anonymous)/mount",
+          "start": 329,
+          "end": 339,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "lively",
+          "scope": "(anonymous)/mount",
+          "start": 344,
+          "end": 344,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "awake",
+          "scope": "(anonymous)/mount",
+          "start": 345,
+          "end": 345,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "tick",
+          "scope": "(anonymous)/mount",
+          "start": 347,
+          "end": 353,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "wake",
+          "scope": "(anonymous)/mount",
+          "start": 354,
+          "end": 354,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "resize",
+          "scope": "(anonymous)/mount",
+          "start": 356,
+          "end": 369,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "lost",
+          "scope": "(anonymous)/mount",
+          "start": 371,
+          "end": 371,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "restored",
+          "scope": "(anonymous)/mount",
+          "start": 372,
+          "end": 372,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "appear",
+          "scope": "(anonymous)/mount",
+          "start": 386,
+          "end": 392,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "file",
+          "scope": "(anonymous)/mount",
+          "start": 394,
+          "end": 401,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "label",
+          "scope": "(anonymous)/mount",
+          "start": 403,
+          "end": 406,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "ping",
+          "scope": "(anonymous)/mount",
+          "start": 408,
+          "end": 412,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "destroy",
+          "scope": "(anonymous)/mount",
+          "start": 414,
+          "end": 424,
+          "params": 0,
+          "async": false
+        }
+      ],
+      "classes": [],
+      "globals": [
+        {
+          "name": "window.HoyField",
+          "line": 433
+        }
+      ],
+      "events": [
+        [
+          "addEventListener:visibilitychange",
+          1
+        ],
+        [
+          "addEventListener:webglcontextlost",
+          1
+        ],
+        [
+          "addEventListener:webglcontextrestored",
+          1
+        ],
+        [
+          "removeEventListener:visibilitychange",
+          1
+        ],
+        [
+          "removeEventListener:webglcontextlost",
+          1
+        ],
+        [
+          "removeEventListener:webglcontextrestored",
+          1
+        ]
+      ],
+      "calls": [
+        [
+          "Math.max",
+          10
+        ],
+        [
+          "Math.hypot",
+          6
+        ],
+        [
+          "seconds",
+          6
+        ],
+        [
+          "wake",
+          6
+        ],
+        [
+          "Math.min",
+          5
+        ],
+        [
+          "saturate",
+          5
+        ],
+        [
+          "Math.abs",
+          4
+        ],
+        [
+          "Math.floor",
+          4
+        ],
+        [
+          "pingTarget",
+          4
+        ],
+        [
+          "gl.isContextLost",
+          3
+        ],
+        [
+          "Math.exp",
+          3
+        ],
+        [
+          "now",
+          3
+        ],
+        [
+          "canvas.addEventListener",
+          2
+        ],
+        [
+          "canvas.getContext",
+          2
+        ],
+        [
+          "canvas.removeEventListener",
+          2
+        ],
+        [
+          "context",
+          2
+        ],
+        [
+          "document.createElement",
+          2
+        ],
+        [
+          "draw",
+          2
+        ],
+        [
+          "gl.clear",
+          2
+        ],
+        [
+          "gl.uniform4fv",
+          2
+        ],
+        [
+          "link",
+          2
+        ],
+        [
+          "map",
+          2
+        ],
+        [
+          "Math.ceil",
+          2
+        ],
+        [
+          "Math.round",
+          2
+        ],
+        [
+          "ping.ease",
+          2
+        ],
+        [
+          "ping.jump",
+          2
+        ],
+        [
+          "requestAnimationFrame",
+          2
+        ],
+        [
+          "resize",
+          2
+        ],
+        [
+          "ring",
+          2
+        ],
+        [
+          "roundedBox",
+          2
+        ],
+        [
+          "smooth",
+          2
+        ],
+        [
+          "smoothstep",
+          2
+        ],
+        [
+          "awake",
+          1
+        ],
+        [
+          "c.clearRect",
+          1
+        ],
+        [
+          "c.createImageData",
+          1
+        ]
+      ],
+      "selectors": [],
+      "imports": [],
+      "exports": [],
+      "counts": {
+        "Program": 1,
+        "ExpressionStatement": 105,
+        "CallExpression": 173,
+        "ArrowFunctionExpression": 24,
+        "BlockStatement": 48,
+        "Literal": 255,
+        "VariableDeclaration": 87,
+        "VariableDeclarator": 121,
+        "Identifier": 1044,
+        "TemplateLiteral": 1,
+        "TemplateElement": 1,
+        "MemberExpression": 233,
+        "BinaryExpression": 181,
+        "ReturnStatement": 24,
+        "UnaryExpression": 38,
+        "FunctionDeclaration": 11,
+        "ObjectPattern": 2,
+        "Property": 35,
+        "ForStatement": 4,
+        "UpdateExpression": 4,
+        "IfStatement": 27,
+        "ContinueStatement": 2,
+        "AssignmentExpression": 41,
+        "ArrayExpression": 22,
+        "ForOfStatement": 2,
+        "ArrayPattern": 6,
+        "LogicalExpression": 40,
+        "ConditionalExpression": 10,
+        "TryStatement": 3,
+        "ObjectExpression": 9,
+        "CatchClause": 3,
+        "NewExpression": 3,
+        "FunctionExpression": 12,
+        "SpreadElement": 1,
+        "AssignmentPattern": 2
+      }
+    },
+    {
+      "url": "https://gethoy.app/assets/hoy.js",
+      "sha256": "d4e163fca217266411effb80979e0be322e165cff2f1df51c0aaab00fa253786",
+      "baselineMatch": true,
+      "bytes": 105929,
+      "lines": 1462,
+      "mode": "script",
+      "functionCount": 248,
+      "functions": [
+        {
+          "name": "$",
+          "scope": "(anonymous)",
+          "start": 28,
+          "end": 28,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "$$",
+          "scope": "(anonymous)",
+          "start": 28,
+          "end": 28,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "stepQ",
+          "scope": "(anonymous)",
+          "start": 44,
+          "end": 44,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "clamp",
+          "scope": "(anonymous)",
+          "start": 49,
+          "end": 49,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "seg",
+          "scope": "(anonymous)",
+          "start": 50,
+          "end": 50,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "lerp",
+          "scope": "(anonymous)",
+          "start": 51,
+          "end": 51,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "smooth",
+          "scope": "(anonymous)",
+          "start": 52,
+          "end": 52,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "inout",
+          "scope": "(anonymous)",
+          "start": 53,
+          "end": 53,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "easeOut",
+          "scope": "(anonymous)",
+          "start": 54,
+          "end": 54,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "rnd",
+          "scope": "(anonymous)",
+          "start": 55,
+          "end": 55,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "make",
+          "scope": "(anonymous)",
+          "start": 56,
+          "end": 56,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "splitWords",
+          "scope": "(anonymous)",
+          "start": 59,
+          "end": 73,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "stateAt",
+          "scope": "(anonymous)",
+          "start": 115,
+          "end": 145,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "sampled",
+          "scope": "(anonymous)",
+          "start": 150,
+          "end": 150,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "spring",
+          "scope": "(anonymous)",
+          "start": 151,
+          "end": 161,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "pos",
+          "scope": "(anonymous)/spring",
+          "start": 153,
+          "end": 156,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "idx",
+          "scope": "(anonymous)",
+          "start": 184,
+          "end": 184,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "peekSync",
+          "scope": "(anonymous)",
+          "start": 191,
+          "end": 191,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "copyOld",
+          "scope": "(anonymous)",
+          "start": 194,
+          "end": 202,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "copy",
+          "scope": "(anonymous)",
+          "start": 203,
+          "end": 203,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "quarters",
+          "scope": "(anonymous)",
+          "start": 255,
+          "end": 266,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "toLinear",
+          "scope": "(anonymous)",
+          "start": 268,
+          "end": 268,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "toScreen8",
+          "scope": "(anonymous)",
+          "start": 268,
+          "end": 268,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "toLab",
+          "scope": "(anonymous)",
+          "start": 269,
+          "end": 272,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "paintGlow",
+          "scope": "(anonymous)",
+          "start": 287,
+          "end": 300,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "turnGlow",
+          "scope": "(anonymous)",
+          "start": 302,
+          "end": 315,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "light",
+          "scope": "(anonymous)",
+          "start": 316,
+          "end": 332,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "fit",
+          "scope": "(anonymous)",
+          "start": 389,
+          "end": 417,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "crowdBase",
+          "scope": "(anonymous)",
+          "start": 421,
+          "end": 421,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "capacity",
+          "scope": "(anonymous)",
+          "start": 422,
+          "end": 422,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "softness",
+          "scope": "(anonymous)",
+          "start": 423,
+          "end": 423,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "portrait",
+          "scope": "(anonymous)",
+          "start": 425,
+          "end": 434,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "buildCrowd",
+          "scope": "(anonymous)",
+          "start": 440,
+          "end": 494,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "spot",
+          "scope": "(anonymous)/buildCrowd",
+          "start": 448,
+          "end": 459,
+          "params": 4,
+          "async": false
+        },
+        {
+          "name": "plant",
+          "scope": "(anonymous)/buildCrowd",
+          "start": 462,
+          "end": 479,
+          "params": 4,
+          "async": false
+        },
+        {
+          "name": "part",
+          "scope": "(anonymous)",
+          "start": 498,
+          "end": 508,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "dx",
+          "scope": "(anonymous)/part",
+          "start": 503,
+          "end": 503,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "setStrip",
+          "scope": "(anonymous)",
+          "start": 510,
+          "end": 515,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "homeX",
+          "scope": "(anonymous)",
+          "start": 517,
+          "end": 517,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "faceX",
+          "scope": "(anonymous)",
+          "start": 518,
+          "end": 518,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "openX",
+          "scope": "(anonymous)",
+          "start": 519,
+          "end": 519,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "wiggle",
+          "scope": "(anonymous)",
+          "start": 521,
+          "end": 525,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "endClose",
+          "scope": "(anonymous)",
+          "start": 530,
+          "end": 534,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "cardMode",
+          "scope": "(anonymous)",
+          "start": 535,
+          "end": 544,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "room",
+          "scope": "(anonymous)",
+          "start": 548,
+          "end": 548,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "size",
+          "scope": "(anonymous)",
+          "start": 549,
+          "end": 559,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "dotUnder",
+          "scope": "(anonymous)",
+          "start": 561,
+          "end": 571,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "closeTo",
+          "scope": "(anonymous)",
+          "start": 574,
+          "end": 584,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "reopen",
+          "scope": "(anonymous)",
+          "start": 586,
+          "end": 586,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "aim",
+          "scope": "(anonymous)",
+          "start": 592,
+          "end": 609,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "quiet",
+          "scope": "(anonymous)",
+          "start": 610,
+          "end": 610,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "arrive",
+          "scope": "(anonymous)",
+          "start": 619,
+          "end": 619,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "riseTrack",
+          "scope": "(anonymous)",
+          "start": 624,
+          "end": 634,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "land",
+          "scope": "(anonymous)",
+          "start": 638,
+          "end": 658,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "bare",
+          "scope": "(anonymous)/land",
+          "start": 655,
+          "end": 655,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "after",
+          "scope": "(anonymous)/land",
+          "start": 656,
+          "end": 656,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "keep",
+          "scope": "(anonymous)",
+          "start": 663,
+          "end": 663,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "hush",
+          "scope": "(anonymous)",
+          "start": 664,
+          "end": 664,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "leave",
+          "scope": "(anonymous)",
+          "start": 665,
+          "end": 671,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "off",
+          "scope": "(anonymous)/leave",
+          "start": 668,
+          "end": 668,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "endFold",
+          "scope": "(anonymous)",
+          "start": 676,
+          "end": 683,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "foldBack",
+          "scope": "(anonymous)",
+          "start": 684,
+          "end": 700,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "cancel",
+          "scope": "(anonymous)/foldBack/(anonymous)",
+          "start": 688,
+          "end": 688,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "fold",
+          "scope": "(anonymous)/foldBack",
+          "start": 689,
+          "end": 699,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "roll",
+          "scope": "(anonymous)",
+          "start": 703,
+          "end": 716,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "off",
+          "scope": "(anonymous)/roll",
+          "start": 708,
+          "end": 708,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "gone",
+          "scope": "(anonymous)/roll/(anonymous)",
+          "start": 711,
+          "end": 711,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "hm",
+          "scope": "(anonymous)",
+          "start": 720,
+          "end": 720,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "tick",
+          "scope": "(anonymous)",
+          "start": 721,
+          "end": 721,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "apply",
+          "scope": "(anonymous)",
+          "start": 726,
+          "end": 842,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "ch",
+          "scope": "(anonymous)/apply",
+          "start": 729,
+          "end": 729,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "press",
+          "scope": "(anonymous)/apply",
+          "start": 821,
+          "end": 821,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "pullStep",
+          "scope": "(anonymous)",
+          "start": 851,
+          "end": 856,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "hurry",
+          "scope": "(anonymous)",
+          "start": 867,
+          "end": 879,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "helloTrack",
+          "scope": "(anonymous)",
+          "start": 881,
+          "end": 892,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "midTrack",
+          "scope": "(anonymous)",
+          "start": 897,
+          "end": 905,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "restAt",
+          "scope": "(anonymous)",
+          "start": 907,
+          "end": 914,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "requant",
+          "scope": "(anonymous)",
+          "start": 919,
+          "end": 934,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "camera",
+          "scope": "(anonymous)",
+          "start": 935,
+          "end": 966,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "mix",
+          "scope": "(anonymous)/camera",
+          "start": 936,
+          "end": 936,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "toScreen",
+          "scope": "(anonymous)",
+          "start": 967,
+          "end": 967,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "turnOf",
+          "scope": "(anonymous)",
+          "start": 978,
+          "end": 978,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "calm",
+          "scope": "(anonymous)",
+          "start": 979,
+          "end": 989,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "landTrack",
+          "scope": "(anonymous)",
+          "start": 990,
+          "end": 1008,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "fanOf",
+          "scope": "(anonymous)",
+          "start": 1018,
+          "end": 1018,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "fanTrack",
+          "scope": "(anonymous)",
+          "start": 1019,
+          "end": 1027,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "tap",
+          "scope": "(anonymous)",
+          "start": 1029,
+          "end": 1029,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "pressing",
+          "scope": "(anonymous)",
+          "start": 1030,
+          "end": 1033,
+          "params": 2,
+          "async": false
+        },
+        {
+          "name": "flyTrack",
+          "scope": "(anonymous)",
+          "start": 1034,
+          "end": 1071,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "under",
+          "scope": "(anonymous)/flyTrack",
+          "start": 1064,
+          "end": 1064,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "voice",
+          "scope": "(anonymous)",
+          "start": 1073,
+          "end": 1073,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "takeTrack",
+          "scope": "(anonymous)",
+          "start": 1074,
+          "end": 1080,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "noteTrack",
+          "scope": "(anonymous)",
+          "start": 1084,
+          "end": 1093,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "along",
+          "scope": "(anonymous)",
+          "start": 1100,
+          "end": 1105,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "screenTrack",
+          "scope": "(anonymous)",
+          "start": 1106,
+          "end": 1122,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "fades",
+          "scope": "(anonymous)",
+          "start": 1125,
+          "end": 1140,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "stampFiles",
+          "scope": "(anonymous)",
+          "start": 1148,
+          "end": 1155,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "two",
+          "scope": "(anonymous)/stampFiles",
+          "start": 1149,
+          "end": 1149,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "finderTrack",
+          "scope": "(anonymous)",
+          "start": 1157,
+          "end": 1177,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "paint",
+          "scope": "(anonymous)",
+          "start": 1179,
+          "end": 1183,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "burst",
+          "scope": "(anonymous)",
+          "start": 1190,
+          "end": 1239,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "toss",
+          "scope": "(anonymous)/burst",
+          "start": 1194,
+          "end": 1199,
+          "params": 3,
+          "async": false
+        },
+        {
+          "name": "step",
+          "scope": "(anonymous)/burst",
+          "start": 1218,
+          "end": 1237,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "unhold",
+          "scope": "(anonymous)",
+          "start": 1249,
+          "end": 1249,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "setRaw",
+          "scope": "(anonymous)",
+          "start": 1251,
+          "end": 1251,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "readRaw",
+          "scope": "(anonymous)",
+          "start": 1252,
+          "end": 1252,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "frame",
+          "scope": "(anonymous)",
+          "start": 1253,
+          "end": 1263,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "kick",
+          "scope": "(anonymous)",
+          "start": 1264,
+          "end": 1264,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "rowOf",
+          "scope": "(anonymous)",
+          "start": 1275,
+          "end": 1275,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "pic",
+          "scope": "(anonymous)",
+          "start": 1276,
+          "end": 1276,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "ptick",
+          "scope": "(anonymous)",
+          "start": 1287,
+          "end": 1287,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "reorder",
+          "scope": "(anonymous)",
+          "start": 1297,
+          "end": 1301,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "buzz",
+          "scope": "(anonymous)",
+          "start": 1306,
+          "end": 1310,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "arrive",
+          "scope": "(anonymous)",
+          "start": 1311,
+          "end": 1322,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "leave",
+          "scope": "(anonymous)",
+          "start": 1323,
+          "end": 1328,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "through",
+          "scope": "(anonymous)",
+          "start": 1332,
+          "end": 1332,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "pframe",
+          "scope": "(anonymous)",
+          "start": 1334,
+          "end": 1344,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "pkick",
+          "scope": "(anonymous)",
+          "start": 1345,
+          "end": 1345,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "later",
+          "scope": "(anonymous)",
+          "start": 1377,
+          "end": 1384,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "shown",
+          "scope": "(anonymous)/later/(anonymous)",
+          "start": 1381,
+          "end": 1381,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "putAt",
+          "scope": "(anonymous)",
+          "start": 1393,
+          "end": 1405,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "jumpTo",
+          "scope": "(anonymous)",
+          "start": 1406,
+          "end": 1412,
+          "params": 1,
+          "async": false
+        },
+        {
+          "name": "sframe",
+          "scope": "(anonymous)",
+          "start": 1445,
+          "end": 1453,
+          "params": 0,
+          "async": false
+        },
+        {
+          "name": "skick",
+          "scope": "(anonymous)",
+          "start": 1454,
+          "end": 1454,
+          "params": 0,
+          "async": false
+        }
+      ],
+      "classes": [],
+      "globals": [],
+      "events": [
+        [
+          "addEventListener:click",
+          3
+        ],
+        [
+          "addEventListener:load",
+          2
+        ],
+        [
+          "addEventListener:change",
+          1
+        ],
+        [
+          "addEventListener:pointerenter",
+          1
+        ],
+        [
+          "addEventListener:pointerleave",
+          1
+        ]
+      ],
+      "calls": [
+        [
+          "$",
+          81
+        ],
+        [
+          "toFixed",
+          70
+        ],
+        [
+          "seg",
+          37
+        ],
+        [
+          "$$",
+          29
+        ],
+        [
+          "forEach",
+          28
+        ],
+        [
+          "ch",
+          26
+        ],
+        [
+          "lerp",
+          26
+        ],
+        [
+          "rnd",
+          25
+        ],
+        [
+          "setTimeout",
+          24
+        ],
+        [
+          "Math.min",
+          21
+        ],
+        [
+          "clamp",
+          20
+        ],
+        [
+          "Math.max",
+          19
+        ],
+        [
+          "make",
+          16
+        ],
+        [
+          "idx",
+          15
+        ],
+        [
+          "inout",
+          14
+        ],
+        [
+          "Math.round",
+          14
+        ],
+        [
+          "Math.pow",
+          13
+        ],
+        [
+          "requestAnimationFrame",
+          12
+        ],
+        [
+          "smooth",
+          11
+        ],
+        [
+          "Math.random",
+          9
+        ],
+        [
+          "spring",
+          9
+        ],
+        [
+          "Math.abs",
+          8
+        ],
+        [
+          "Math.exp",
+          8
+        ],
+        [
+          "Math.floor",
+          8
+        ],
+        [
+          "paint",
+          8
+        ],
+        [
+          "addEventListener",
+          7
+        ],
+        [
+          "card.classList.remove",
+          7
+        ],
+        [
+          "card.classList.toggle",
+          7
+        ],
+        [
+          "clearTimeout",
+          7
+        ],
+        [
+          "Math.sin",
+          6
+        ],
+        [
+          "mix",
+          6
+        ],
+        [
+          "peekSync",
+          6
+        ],
+        [
+          "shot.style.setProperty",
+          6
+        ],
+        [
+          "size",
+          6
+        ],
+        [
+          "slice",
+          6
+        ]
+      ],
+      "selectors": [
+        [
+          ".rot",
+          1
+        ],
+        [
+          "section",
+          1
+        ]
+      ],
+      "imports": [],
+      "exports": [],
+      "counts": {
+        "Program": 1,
+        "ExpressionStatement": 644,
+        "CallExpression": 1226,
+        "ArrowFunctionExpression": 248,
+        "BlockStatement": 239,
+        "VariableDeclaration": 419,
+        "VariableDeclarator": 634,
+        "Identifier": 6794,
+        "MemberExpression": 2071,
+        "AssignmentPattern": 2,
+        "ArrayExpression": 120,
+        "SpreadElement": 9,
+        "Literal": 2210,
+        "LogicalExpression": 177,
+        "ConditionalExpression": 152,
+        "BinaryExpression": 1410,
+        "IfStatement": 177,
+        "UnaryExpression": 129,
+        "ReturnStatement": 56,
+        "NewExpression": 13,
+        "AssignmentExpression": 257,
+        "UpdateExpression": 28,
+        "ObjectExpression": 129,
+        "Property": 408,
+        "ForStatement": 17,
+        "WhileStatement": 6,
+        "ForInStatement": 4,
+        "TryStatement": 3,
+        "CatchClause": 3,
+        "ArrayPattern": 4,
+        "SequenceExpression": 1,
+        "BreakStatement": 1,
+        "ContinueStatement": 4,
+        "ForOfStatement": 1
+      }
+    }
+  ]
+}
