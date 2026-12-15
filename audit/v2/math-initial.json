@@ -1,0 +1,138 @@
+[
+  {
+    "id": "field.js:3830",
+    "name": "saturate",
+    "status": "PASS_SAMPLED",
+    "matches": 11,
+    "total": 11,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4702",
+    "name": "clamp",
+    "status": "HOLD",
+    "matches": 726,
+    "total": 1331,
+    "maxError": 4,
+    "mismatches": [
+      {
+        "args": [
+          -2,
+          -1,
+          -2
+        ],
+        "expected": -2,
+        "actual": -1
+      },
+      {
+        "args": [
+          -2,
+          -0.25,
+          -2
+        ],
+        "expected": -2,
+        "actual": -0.25
+      },
+      {
+        "args": [
+          -2,
+          -0.25,
+          -1
+        ],
+        "expected": -1,
+        "actual": -0.25
+      },
+      {
+        "args": [
+          -2,
+          0,
+          -2
+        ],
+        "expected": -2,
+        "actual": 0
+      },
+      {
+        "args": [
+          -2,
+          0,
+          -1
+        ],
+        "expected": -1,
+        "actual": 0
+      }
+    ]
+  },
+  {
+    "id": "hoy.js:4818",
+    "name": "lerp",
+    "status": "PASS_SAMPLED",
+    "matches": 1331,
+    "total": 1331,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4865",
+    "name": "smooth",
+    "status": "PASS_SAMPLED",
+    "matches": 11,
+    "total": 11,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4907",
+    "name": "inout",
+    "status": "HOLD",
+    "matches": 3,
+    "total": 11,
+    "maxError": 40,
+    "mismatches": [
+      {
+        "args": [
+          -2
+        ],
+        "expected": -32,
+        "actual": 8
+      },
+      {
+        "args": [
+          -1
+        ],
+        "expected": -4,
+        "actual": 2
+      },
+      {
+        "args": [
+          -0.25
+        ],
+        "expected": -0.0625,
+        "actual": 0.125
+      },
+      {
+        "args": [
+          0.125
+        ],
+        "expected": 0.0078125,
+        "actual": 0.03125
+      },
+      {
+        "args": [
+          0.25
+        ],
+        "expected": 0.0625,
+        "actual": 0.125
+      }
+    ]
+  },
+  {
+    "id": "hoy.js:4990",
+    "name": "easeOut",
+    "status": "PASS_SAMPLED",
+    "matches": 11,
+    "total": 11,
+    "maxError": 0,
+    "mismatches": []
+  }
+]
