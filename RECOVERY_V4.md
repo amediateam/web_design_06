@@ -1,0 +1,2 @@
+# V4 — offline evidence replay
+Baseline 50a500fa745ebd832a732f177f92460ea4b56d65. No production requests. V3 oracle summary retained, original bytes absent from tracked repo. Archived examples are a subset of 13,600 historical comparisons; candidate-to-candidate consistency is not fresh original evidence. New PRNG, palette, rounded box, ring and rect interpolation fixtures remain HOLD_ORIGINAL. No speculative fixture integrated into main app. Results pending CI.

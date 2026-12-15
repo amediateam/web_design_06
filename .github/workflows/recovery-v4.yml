@@ -1,0 +1,33 @@
+name: V4 offline evidence replay
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - scripts/v4/**
+      - prototype/src/engines/accepted/**
+      - prototype/src/engines/lab/v4/**
+      - .github/workflows/recovery-v4.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund typescript@5.9.3
+      - run: npx tsc --noEmit --strict --target ES2022 --module ESNext --moduleResolution Bundler --allowImportingTsExtensions --lib ES2022,DOM prototype/src/engines/accepted/index.ts prototype/src/engines/lab/v4/geometry.ts prototype/src/engines/lab/v4/timeline.ts prototype/src/engines/lab/v4/prng.ts
+      - run: node --experimental-strip-types scripts/v4/source-preflight.mjs
+      - run: node --experimental-strip-types scripts/v4/replay.mjs
+      - run: cd prototype && npm install --ignore-scripts --no-audit --no-fund && npm test && npm run build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v4-offline-evidence
+          path: evidence/v4/
