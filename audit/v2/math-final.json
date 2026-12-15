@@ -1,0 +1,56 @@
+[
+  {
+    "id": "field.js:3830",
+    "name": "saturate",
+    "status": "PASS_SAMPLED",
+    "matches": 11,
+    "total": 11,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4702",
+    "name": "clamp",
+    "status": "PASS_SAMPLED",
+    "matches": 1331,
+    "total": 1331,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4818",
+    "name": "lerp",
+    "status": "PASS_SAMPLED",
+    "matches": 1331,
+    "total": 1331,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4865",
+    "name": "smooth",
+    "status": "PASS_SAMPLED",
+    "matches": 11,
+    "total": 11,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4907",
+    "name": "inout",
+    "status": "PASS_SAMPLED",
+    "matches": 11,
+    "total": 11,
+    "maxError": 0,
+    "mismatches": []
+  },
+  {
+    "id": "hoy.js:4990",
+    "name": "easeOut",
+    "status": "PASS_SAMPLED",
+    "matches": 11,
+    "total": 11,
+    "maxError": 0,
+    "mismatches": []
+  }
+]

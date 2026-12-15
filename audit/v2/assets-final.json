@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://gethoy.app/assets/img/people/",
+    "status": 301,
+    "type": "text/html; charset=iso-8859-1",
+    "declaredBytes": "244"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/finder/",
+    "status": 301,
+    "type": "text/html; charset=iso-8859-1",
+    "declaredBytes": "244"
+  },
+  {
+    "url": "https://gethoy.app/",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "declaredBytes": "18209",
+    "bytes": 55871,
+    "sha256": "dc45a1d1c02afaac1bdeb6ba99376a6a7e4c18484e59e4fdfa0d0d9b1d757e68"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/favicon.png",
+    "status": 200,
+    "type": "image/png",
+    "declaredBytes": "3522",
+    "bytes": 3522,
+    "sha256": "d7662154512348831e1348fcf9f3c6fc300f43258099575c0d5ad396d81d93ee"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/apple-touch-icon.png",
+    "status": 200,
+    "type": "image/png",
+    "declaredBytes": "5437",
+    "bytes": 5437,
+    "sha256": "2f68d0d899cf587d8b3ed14e6b4fef177a515e932d3ee66e6908ba3c5b3fc643"
+  },
+  {
+    "url": "https://gethoy.app/assets/site.css",
+    "status": 200,
+    "type": "text/css",
+    "declaredBytes": "9608",
+    "bytes": 30551,
+    "sha256": "0233d13853094c40ff401076a3920e1b0effede42c9a1803138ab1e3ca7d1c84"
+  },
+  {
+    "url": "https://gethoy.app/assets/hoy.css",
+    "status": 200,
+    "type": "text/css",
+    "declaredBytes": "21543",
+    "bytes": 76399,
+    "sha256": "4a0e5b626f28c2cf979c075dd1f3909e0bf9345adc617bd2f3d8557b519bea46"
+  },
+  {
+    "url": "https://gethoy.app/assets/site.js",
+    "status": 200,
+    "type": "text/javascript",
+    "declaredBytes": "910",
+    "bytes": 2033,
+    "sha256": "b7c6057009a55d175e74fe89993e5b0521fe48c8c8f1913fb038d43105675eae"
+  },
+  {
+    "url": "https://gethoy.app/assets/face.js",
+    "status": 200,
+    "type": "text/javascript",
+    "declaredBytes": "9592",
+    "bytes": 22994,
+    "sha256": "4afd86178e23dd622d0acbda1ea8e908221fa882a2339fab3646f40cfb5a65a3"
+  },
+  {
+    "url": "https://gethoy.app/assets/field.js",
+    "status": 200,
+    "type": "text/javascript",
+    "declaredBytes": "6546",
+    "bytes": 17883,
+    "sha256": "96039a8aaf43c326965ac840056d0d18fee4eedb9f83c199543b4e511f0acb24"
+  },
+  {
+    "url": "https://gethoy.app/assets/hoy.js",
+    "status": 200,
+    "type": "text/javascript",
+    "declaredBytes": "36785",
+    "bytes": 105929,
+    "sha256": "d4e163fca217266411effb80979e0be322e165cff2f1df51c0aaab00fa253786"
+  },
+  {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js",
+    "status": "EXTERNAL_NOT_FETCHED"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/dominik.avif",
+    "status": 200,
+    "type": "image/avif",
+    "declaredBytes": "19778",
+    "bytes": 19778,
+    "sha256": "77dea59d1657dc3cde6e2087234cdf5083513d55eed93dee9ef75f1f4310730a"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/dominik.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "62742",
+    "bytes": 62742,
+    "sha256": "5268a687a2c0fed1dbd811d4a657e78db0565c857163b19826304060ca604f7b"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/christopher.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "9029",
+    "bytes": 9029,
+    "sha256": "dc33f958a3f27f74ed615acc9762c14a911f638f365b2993bc6bfbc305a14d4d"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/screen.avif",
+    "status": 200,
+    "type": "image/avif",
+    "declaredBytes": "64408",
+    "bytes": 64408,
+    "sha256": "9ddff98a4f6d75ac568f3b2181604b4a010cc50180e8bab8430307af0823a246"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/screen.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "161854",
+    "bytes": 161854,
+    "sha256": "4d36edee73894dde3f06c3a51db326392e10f602d38335f050889db03f7dfabc"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/drop-photo.avif",
+    "status": 200,
+    "type": "image/avif",
+    "declaredBytes": "10202",
+    "bytes": 10202,
+    "sha256": "7682cbbd6054367d433c60136ddfa1fd17b893b3f3fadc7efe2b9a55b6b4ad35"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/drop-photo.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "79687",
+    "bytes": 79687,
+    "sha256": "79e14ee7badc7f97d849b2591531b45bcef29434977313aaba1f0d804fcfdd03"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/rodrigo.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "10196",
+    "bytes": 10196,
+    "sha256": "b2be99bc977ec15958042578d554bd58960c71d5c844795ff01891d7d31250b9"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/kofi.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "7787",
+    "bytes": 7787,
+    "sha256": "991f053e27478e84c3fdeb1250c849dd34fa23cb83feff50ff0bb4bb829d6444"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/finn.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "6144",
+    "bytes": 6144,
+    "sha256": "453c32eb16c65ea80d14f37faf133439fe54850a2c2d4fef11152cfdb89b1dad"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/phone/w2.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "4335",
+    "bytes": 4335,
+    "sha256": "7e45c9c5abf014354f1e7fcb2e954f6858b711c013a3e14fd05b835b886bfd08"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/mark.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "8593",
+    "bytes": 8593,
+    "sha256": "6a94ed3b4443416e31ad4149db9d3a13c47679c4b6845b297efb7410716b6bd1"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/sofia.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "7927",
+    "bytes": 7927,
+    "sha256": "bee46ce67a93677764a6fa086c006ff25670b2ae9dcac64a11b95e1b6e03bd62"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/phone/w3.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "4982",
+    "bytes": 4982,
+    "sha256": "394ea4358a62939b99ddbbba652fb365b85474209b47a03e10e1bd48cbc1a23e"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/phone/w4.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "4550",
+    "bytes": 4550,
+    "sha256": "8bbc3493fbb830b0d47c9dd33048825a1591dcee86ca694760b0c55d515a7c82"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/phone/monocle.png",
+    "status": 200,
+    "type": "image/png",
+    "declaredBytes": "2046",
+    "bytes": 2046,
+    "sha256": "188c14d552c01d1c08379169cfb58990f64c79385e2658e38e064f4263d98af6"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/josh.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "7982",
+    "bytes": 7982,
+    "sha256": "45adb97a765a43975508382b952b85a9e7557b8f1ffc3f81756726cc0863d0f3"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/people/ashley.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "9194",
+    "bytes": 9194,
+    "sha256": "bc0f656c102672a206145d6ad00fde67ef484703c13a0965334d7a61c9f2941d"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/phone/w1.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "6696",
+    "bytes": 6696,
+    "sha256": "5a8c026694021a033f9bf4d2fc37f60884e2546c63364e5b0cc2f225f58f0c4f"
+  },
+  {
+    "url": "https://gethoy.app/why",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "declaredBytes": "3824",
+    "bytes": 12097,
+    "sha256": "61e233f580806eff4afe2dd202dc8f7dc9ee614f6283ff9f3b3bc8ab0fb7886b"
+  },
+  {
+    "url": "https://gethoy.app/terms",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "declaredBytes": "4519",
+    "bytes": 10197,
+    "sha256": "1605b3c8a9dfe4574122d7faabad0146a18a98cc6dfce9efd139a1bda2280e14"
+  },
+  {
+    "url": "https://gethoy.app/changelog",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "declaredBytes": "6277",
+    "bytes": 16739,
+    "sha256": "db3c225cacd9c80937ca512cdfa19e54184d09b8451fcd1f0a7e8d2a65d368ae"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/crowd.jpg",
+    "status": 200,
+    "type": "image/jpeg",
+    "declaredBytes": "153779",
+    "bytes": 153779,
+    "sha256": "ea12f94763f09d89a6a272355f2e5b79d2cbbc3fa910ff7e4ae64eb4b6a2ccb3"
+  },
+  {
+    "url": "https://gethoy.app/assets/img/crowd.avif",
+    "status": 200,
+    "type": "image/avif",
+    "declaredBytes": "82275",
+    "bytes": 82275,
+    "sha256": "a7ca2cb50cfbf28811278f63d169793ac9c0c93a6ed723f6af15748f14625b63"
+  }
+]
