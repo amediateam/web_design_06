@@ -1,0 +1,8 @@
+{
+  "run": 49482743497,
+  "job": 152330008832,
+  "status": "ENVIRONMENT_BLOCKED",
+  "cause": "Playwright 1.58.2 does not support chromium on ubuntu26.04-x64",
+  "fix": "Pin browser job to ubuntu-24.04",
+  "browserAssertions": 0
+}
