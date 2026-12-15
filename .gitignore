@@ -1,0 +1,6 @@
+evidence/
+node_modules/
+dist/
+.env*
+!.env.example
+__pycache__/
