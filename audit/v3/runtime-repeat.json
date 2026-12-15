@@ -1,0 +1,851 @@
+{
+  "runtime": [
+    {
+      "width": 1440,
+      "reduced": true,
+      "forcedCpu": false,
+      "status": 429,
+      "pass": false,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": true,
+      "forcedCpu": true,
+      "status": 200,
+      "pass": true,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 29610,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                8,
+                6241.06,
+                64,
+                64
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "inline"
+            },
+            {
+              "id": "",
+              "rect": [
+                8,
+                6309.06,
+                300,
+                150
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "inline"
+            }
+          ],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 7178,
+          "scrollHeight": 29610,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                8,
+                -936.94,
+                64,
+                64
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "inline"
+            },
+            {
+              "id": "",
+              "rect": [
+                8,
+                -868.94,
+                300,
+                150
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "inline"
+            }
+          ],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 14355,
+          "scrollHeight": 29610,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                8,
+                -8113.94,
+                64,
+                64
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "inline"
+            },
+            {
+              "id": "",
+              "rect": [
+                8,
+                -8045.94,
+                300,
+                150
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "inline"
+            }
+          ],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 21533,
+          "scrollHeight": 29610,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                8,
+                -15291.94,
+                64,
+                64
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "inline"
+            },
+            {
+              "id": "",
+              "rect": [
+                8,
+                -15223.94,
+                300,
+                150
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "inline"
+            }
+          ],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 28710,
+          "scrollHeight": 29610,
+          "scrollWidth": 1440,
+          "canvases": [
+            {
+              "id": "",
+              "rect": [
+                8,
+                -22468.94,
+                64,
+                64
+              ],
+              "width": 64,
+              "height": 64,
+              "context": null,
+              "display": "inline"
+            },
+            {
+              "id": "",
+              "rect": [
+                8,
+                -22400.94,
+                300,
+                150
+              ],
+              "width": 300,
+              "height": 150,
+              "context": null,
+              "display": "inline"
+            }
+          ],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "forcedCpu": false,
+      "status": 429,
+      "pass": false,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "reduced": false,
+      "forcedCpu": true,
+      "status": 429,
+      "pass": false,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 900,
+          "scrollWidth": 1440,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "forcedCpu": false,
+      "status": 429,
+      "pass": false,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": true,
+      "forcedCpu": true,
+      "status": 429,
+      "pass": false,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "forcedCpu": false,
+      "status": 429,
+      "pass": false,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "forcedCpu": true,
+      "status": 429,
+      "pass": false,
+      "errors": [],
+      "samples": [
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        },
+        {
+          "y": 0,
+          "scrollHeight": 844,
+          "scrollWidth": 390,
+          "canvases": [],
+          "contexts": [],
+          "face": [],
+          "field": []
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/",
+      "status": 429,
+      "final": "/",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/why",
+      "status": 429,
+      "final": "/why",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/terms",
+      "status": 429,
+      "final": "/terms",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/privacy-policy",
+      "status": 429,
+      "final": "/privacy-policy",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 1440,
+      "height": 900,
+      "path": "/changelog",
+      "status": 429,
+      "final": "/changelog",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/",
+      "status": 200,
+      "next": true,
+      "prev": true,
+      "reset": true,
+      "reducedStable": true,
+      "final": "/",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/why",
+      "status": 200,
+      "final": "/why",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/terms",
+      "status": 200,
+      "final": "/terms",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/privacy-policy",
+      "status": 200,
+      "final": "/terms#privacy",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 1440,
+      "height": 900,
+      "path": "/changelog",
+      "status": 200,
+      "final": "/changelog",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/",
+      "status": 429,
+      "final": "/",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/why",
+      "status": 429,
+      "final": "/why",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/terms",
+      "status": 429,
+      "final": "/terms",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/privacy-policy",
+      "status": 429,
+      "final": "/privacy-policy",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "original",
+      "width": 390,
+      "height": 844,
+      "path": "/changelog",
+      "status": 429,
+      "final": "/changelog",
+      "errors": [],
+      "pass": false
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/",
+      "status": 200,
+      "next": true,
+      "prev": true,
+      "reset": true,
+      "reducedStable": true,
+      "final": "/",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/why",
+      "status": 200,
+      "final": "/why",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/terms",
+      "status": 200,
+      "final": "/terms",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/privacy-policy",
+      "status": 200,
+      "final": "/terms#privacy",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "target": "prototype",
+      "width": 390,
+      "height": 844,
+      "path": "/changelog",
+      "status": 200,
+      "final": "/changelog",
+      "errors": [],
+      "pass": true
+    }
+  ],
+  "lab": [
+    {
+      "width": 1440,
+      "height": 900,
+      "mode": "gpu",
+      "cpuMode": "cpu",
+      "pixelDiff": 0,
+      "pixelTotal": 12288,
+      "faceDeterministic": true,
+      "faceDistinct": true,
+      "blinkReduced": true,
+      "blinkCloses": true,
+      "springError": 4.0188232097726484e-7,
+      "camera": {
+        "x": 6,
+        "y": 8
+      },
+      "track": 5,
+      "rafStopped": true,
+      "reducedFrames": 1,
+      "contextRecovery": "RESTORED",
+      "lostToCpu": true,
+      "contextCounts": {
+        "lost": 1,
+        "restored": 1
+      },
+      "cleaned": true,
+      "repeatClean": true,
+      "errors": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "gpu",
+      "cpuMode": "cpu",
+      "pixelDiff": 0,
+      "pixelTotal": 12288,
+      "faceDeterministic": true,
+      "faceDistinct": true,
+      "blinkReduced": true,
+      "blinkCloses": true,
+      "springError": 4.0188232097726484e-7,
+      "camera": {
+        "x": 6,
+        "y": 8
+      },
+      "track": 5,
+      "rafStopped": true,
+      "reducedFrames": 1,
+      "contextRecovery": "RESTORED",
+      "lostToCpu": true,
+      "contextCounts": {
+        "lost": 1,
+        "restored": 1
+      },
+      "cleaned": true,
+      "repeatClean": true,
+      "errors": [],
+      "pass": true
+    }
+  ]
+}

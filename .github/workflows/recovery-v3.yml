@@ -4,8 +4,6 @@ on:
     branches: [recovery/production-audit]
     paths:
       - scripts/v3/**
-      - prototype/**
-      - .github/workflows/recovery-v3.yml
   workflow_dispatch:
 permissions:
   contents: read

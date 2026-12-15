@@ -1,0 +1,2068 @@
+{
+  "structures": [
+    {
+      "file": "face.js",
+      "id": "face.js:4720",
+      "name": "fnv",
+      "line": 58,
+      "end": 62,
+      "params": [
+        "text"
+      ],
+      "bodyHash": "5d8daaa0b01bec74cd45ec346fa2a8f270fa038ccb5ec20fc901016e0b10b620",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 2,
+        "VariableDeclarator": 2,
+        "Identifier": 11,
+        "Literal": 2,
+        "ForOfStatement": 1,
+        "CallExpression": 2,
+        "MemberExpression": 1,
+        "NewExpression": 1,
+        "ExpressionStatement": 1,
+        "AssignmentExpression": 1,
+        "BinaryExpression": 3,
+        "ReturnStatement": 1
+      }
+    },
+    {
+      "file": "face.js",
+      "id": "face.js:4977",
+      "name": "draws",
+      "line": 65,
+      "end": 74,
+      "params": [
+        "seed"
+      ],
+      "bodyHash": "cbbb52c0a2d7450956eeb3d72980244706cb5502f05371d9f4f6a7ff9e240168",
+      "nodeKinds": {
+        "BlockStatement": 2,
+        "VariableDeclaration": 2,
+        "VariableDeclarator": 2,
+        "Identifier": 22,
+        "BinaryExpression": 14,
+        "ReturnStatement": 2,
+        "ArrowFunctionExpression": 1,
+        "ExpressionStatement": 3,
+        "AssignmentExpression": 3,
+        "Literal": 6,
+        "CallExpression": 2
+      }
+    },
+    {
+      "file": "face.js",
+      "id": "face.js:15558",
+      "name": "eyes",
+      "line": 246,
+      "end": 263,
+      "params": [
+        "face",
+        "small"
+      ],
+      "bodyHash": "d5b29ac35710f830e3d493e3ad902e4ee3b852596225a0f7754d17d51741c3ef",
+      "nodeKinds": {
+        "BlockStatement": 2,
+        "VariableDeclaration": 9,
+        "VariableDeclarator": 14,
+        "Identifier": 77,
+        "CallExpression": 11,
+        "MemberExpression": 15,
+        "BinaryExpression": 15,
+        "Literal": 21,
+        "ConditionalExpression": 9,
+        "SpreadElement": 1,
+        "ArrowFunctionExpression": 2,
+        "UnaryExpression": 1,
+        "ReturnStatement": 2,
+        "TemplateLiteral": 5,
+        "TemplateElement": 15
+      }
+    },
+    {
+      "file": "face.js",
+      "id": "face.js:20802",
+      "name": "blink",
+      "line": 325,
+      "end": 362,
+      "params": [
+        "root"
+      ],
+      "bodyHash": "a0e62e81ef80c9bd7082798f3c315b535f18e9fd8335fbd7508a6e2d4eaf93a8",
+      "nodeKinds": {
+        "BlockStatement": 10,
+        "VariableDeclaration": 13,
+        "VariableDeclarator": 15,
+        "Identifier": 112,
+        "ArrowFunctionExpression": 4,
+        "IfStatement": 7,
+        "LogicalExpression": 7,
+        "BinaryExpression": 18,
+        "UnaryExpression": 7,
+        "Literal": 23,
+        "MemberExpression": 21,
+        "ReturnStatement": 3,
+        "CallExpression": 16,
+        "NewExpression": 1,
+        "ArrayExpression": 3,
+        "ForOfStatement": 2,
+        "ConditionalExpression": 1,
+        "ContinueStatement": 2,
+        "TryStatement": 1,
+        "ExpressionStatement": 8,
+        "AssignmentExpression": 3,
+        "CatchClause": 1,
+        "ArrayPattern": 1,
+        "ObjectExpression": 4,
+        "Property": 10
+      }
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:3830",
+      "name": "saturate",
+      "line": 89,
+      "end": 89,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "602a3f5a3f75e96d5328ead05babf037869b7a2ca24758c3c93d1c36a8aee18e",
+      "nodeKinds": {
+        "CallExpression": 2,
+        "MemberExpression": 2,
+        "Identifier": 5,
+        "Literal": 2
+      }
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:3885",
+      "name": "smoothstep",
+      "line": 90,
+      "end": 90,
+      "params": [
+        "a",
+        "b",
+        "x"
+      ],
+      "bodyHash": "db0283e7c8698fe4297c08fd0a8ddb7d17282c01c9ce993110a2949d2b0241a3",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 1,
+        "Identifier": 9,
+        "CallExpression": 1,
+        "BinaryExpression": 7,
+        "ReturnStatement": 1,
+        "Literal": 2
+      }
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:3985",
+      "name": "ring",
+      "line": 91,
+      "end": 91,
+      "params": [
+        "d",
+        "front",
+        "width"
+      ],
+      "bodyHash": "6773e6b34530ac3a9f93dfb883085c1fb940dc15933659593ac443ff67585c10",
+      "nodeKinds": {
+        "CallExpression": 1,
+        "MemberExpression": 1,
+        "Identifier": 5,
+        "UnaryExpression": 1,
+        "BinaryExpression": 3,
+        "Literal": 1
+      }
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:4068",
+      "name": "roundedBox",
+      "line": 92,
+      "end": 95,
+      "params": [
+        "px",
+        "py",
+        "ex",
+        "ey",
+        "r"
+      ],
+      "bodyHash": "3c2025a228dd4c0e04908aef982c1842895f7db3a42c5c0ea68b2dc2f30a151f",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 2,
+        "Identifier": 27,
+        "BinaryExpression": 6,
+        "CallExpression": 7,
+        "MemberExpression": 7,
+        "ReturnStatement": 1,
+        "Literal": 3
+      }
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:7365",
+      "name": "onGPU",
+      "line": 170,
+      "end": 222,
+      "params": [
+        "canvas"
+      ],
+      "bodyHash": "309b795481a4dc0cec8e3095947aafade724f014e2531a0bcd66bfa5bacd5a30",
+      "nodeKinds": {
+        "BlockStatement": 4,
+        "VariableDeclaration": 6,
+        "VariableDeclarator": 9,
+        "Identifier": 149,
+        "CallExpression": 29,
+        "IfStatement": 4,
+        "UnaryExpression": 7,
+        "ReturnStatement": 5,
+        "Literal": 32,
+        "ArrowFunctionExpression": 2,
+        "ExpressionStatement": 27,
+        "AssignmentExpression": 6,
+        "MemberExpression": 56,
+        "NewExpression": 1,
+        "ArrayExpression": 1,
+        "ObjectExpression": 2,
+        "ForOfStatement": 1,
+        "Property": 4,
+        "FunctionExpression": 2,
+        "LogicalExpression": 1,
+        "BinaryExpression": 3
+      }
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:9342",
+      "name": "onCPU",
+      "line": 225,
+      "end": 257,
+      "params": [
+        "canvas"
+      ],
+      "bodyHash": "0ece6a53e4cf773063ec6ec5985cc11f7bd6c4be75cb65ab8865cf2544e13304",
+      "nodeKinds": {
+        "BlockStatement": 7,
+        "VariableDeclaration": 11,
+        "VariableDeclarator": 17,
+        "Identifier": 142,
+        "CallExpression": 17,
+        "MemberExpression": 31,
+        "Literal": 23,
+        "ReturnStatement": 1,
+        "LogicalExpression": 3,
+        "ObjectExpression": 1,
+        "Property": 4,
+        "FunctionExpression": 3,
+        "ArrowFunctionExpression": 3,
+        "BinaryExpression": 34,
+        "IfStatement": 2,
+        "UnaryExpression": 1,
+        "ExpressionStatement": 9,
+        "AssignmentExpression": 5,
+        "ArrayPattern": 1,
+        "ForStatement": 2,
+        "UpdateExpression": 2,
+        "ContinueStatement": 1
+      }
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:11845",
+      "name": "smooth",
+      "line": 282,
+      "end": 301,
+      "params": [],
+      "bodyHash": "48cb3768786e155b9545ba119c4de13404b16bdbd8005211c2930f3ebd7fa6b9",
+      "nodeKinds": {
+        "BlockStatement": 5,
+        "VariableDeclaration": 7,
+        "VariableDeclarator": 12,
+        "Identifier": 82,
+        "BinaryExpression": 20,
+        "Literal": 11,
+        "MemberExpression": 6,
+        "ArrowFunctionExpression": 4,
+        "CallExpression": 8,
+        "UnaryExpression": 1,
+        "ReturnStatement": 4,
+        "ArrayExpression": 3,
+        "ArrayPattern": 4,
+        "ObjectExpression": 1,
+        "Property": 5,
+        "ConditionalExpression": 1,
+        "FunctionExpression": 2,
+        "IfStatement": 1,
+        "ExpressionStatement": 2,
+        "AssignmentExpression": 2
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4702",
+      "name": "clamp",
+      "line": 49,
+      "end": 49,
+      "params": [
+        "v",
+        "a",
+        "b"
+      ],
+      "bodyHash": "5e049bc4a516cc21605d3bb6a4062114006fea88fcad8eb233154f19017862d6",
+      "nodeKinds": {
+        "CallExpression": 2,
+        "MemberExpression": 2,
+        "Identifier": 7
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4758",
+      "name": "seg",
+      "line": 50,
+      "end": 50,
+      "params": [
+        "v",
+        "a",
+        "b"
+      ],
+      "bodyHash": "de89177024ca12017cc5c5a071c9b71ab42cdb035bfeb66fed5ab2b48ac7030b",
+      "nodeKinds": {
+        "CallExpression": 1,
+        "Identifier": 5,
+        "BinaryExpression": 3,
+        "Literal": 2
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4818",
+      "name": "lerp",
+      "line": 51,
+      "end": 51,
+      "params": [
+        "a",
+        "b",
+        "u"
+      ],
+      "bodyHash": "ed7daaecc5b030ae7bb8ba20930c56759f0ce77a8781ae8e6c72b5dc2d93eb3c",
+      "nodeKinds": {
+        "BinaryExpression": 3,
+        "Identifier": 4
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4865",
+      "name": "smooth",
+      "line": 52,
+      "end": 52,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "2482e8664579911a1785eb1ca12fcd500352bb7a769ac092f4add0f98cd8fc02",
+      "nodeKinds": {
+        "BinaryExpression": 4,
+        "Identifier": 3,
+        "Literal": 2
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4907",
+      "name": "inout",
+      "line": 53,
+      "end": 53,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "5d9576150112bf31f8b725b4558b770a1ccf8e1d57735a9b58f679b6721cccaa",
+      "nodeKinds": {
+        "ConditionalExpression": 1,
+        "BinaryExpression": 8,
+        "Identifier": 7,
+        "Literal": 7,
+        "CallExpression": 1,
+        "MemberExpression": 1,
+        "UnaryExpression": 1
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4990",
+      "name": "easeOut",
+      "line": 54,
+      "end": 54,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "5afbea5177caa59b7e00e30cb89a5fd4c60b6d4b18e099912b9e6fc7314aabd7",
+      "nodeKinds": {
+        "BinaryExpression": 2,
+        "Literal": 3,
+        "CallExpression": 1,
+        "MemberExpression": 1,
+        "Identifier": 3
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:9928",
+      "name": "stateAt",
+      "line": 115,
+      "end": 145,
+      "params": [
+        "U"
+      ],
+      "bodyHash": "cdd961bebff16f198eec299981bc37684260918037d0d667e1774298063a57c7",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 3,
+        "VariableDeclarator": 3,
+        "Identifier": 226,
+        "ConditionalExpression": 21,
+        "LogicalExpression": 18,
+        "BinaryExpression": 69,
+        "MemberExpression": 76,
+        "Literal": 41,
+        "CallExpression": 4,
+        "ArrowFunctionExpression": 3,
+        "ReturnStatement": 1,
+        "ObjectExpression": 1,
+        "Property": 24,
+        "UnaryExpression": 1
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:12978",
+      "name": "spring",
+      "line": 151,
+      "end": 161,
+      "params": [
+        "response",
+        "damping"
+      ],
+      "bodyHash": "b22804db7b0643b11dd15f947669c1467b2704ced7fd7a6d1e547c9ecc0e67d7",
+      "nodeKinds": {
+        "BlockStatement": 3,
+        "VariableDeclaration": 4,
+        "VariableDeclarator": 5,
+        "Identifier": 68,
+        "BinaryExpression": 33,
+        "Literal": 16,
+        "MemberExpression": 10,
+        "ArrowFunctionExpression": 1,
+        "IfStatement": 2,
+        "CallExpression": 10,
+        "ReturnStatement": 4,
+        "UnaryExpression": 5,
+        "WhileStatement": 1,
+        "LogicalExpression": 1,
+        "ConditionalExpression": 2,
+        "ExpressionStatement": 1,
+        "AssignmentExpression": 1,
+        "ObjectExpression": 2,
+        "Property": 4
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:21598",
+      "name": "toLinear",
+      "line": 268,
+      "end": 268,
+      "params": [
+        "c"
+      ],
+      "bodyHash": "df33b89c94732448f55912ffc829234d32b40dee29991bbeace0ba4feef1ebd5",
+      "nodeKinds": {
+        "ConditionalExpression": 1,
+        "BinaryExpression": 4,
+        "Identifier": 5,
+        "Literal": 5,
+        "CallExpression": 1,
+        "MemberExpression": 1
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:21678",
+      "name": "toScreen8",
+      "line": 268,
+      "end": 268,
+      "params": [
+        "c"
+      ],
+      "bodyHash": "f44973b579ed6297961f048e410f502de9c1697e4972795e3f5ad89d2930d46d",
+      "nodeKinds": {
+        "CallExpression": 3,
+        "MemberExpression": 2,
+        "Identifier": 8,
+        "BinaryExpression": 6,
+        "Literal": 9,
+        "ConditionalExpression": 1
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:21795",
+      "name": "toLab",
+      "line": 269,
+      "end": 272,
+      "params": [
+        "r",
+        "g",
+        "b"
+      ],
+      "bodyHash": "0ebcf866eeec34a1f37e31ecf4be7625c56bea2d929d1456970e58107cf5f706",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 3,
+        "Identifier": 27,
+        "CallExpression": 3,
+        "MemberExpression": 3,
+        "BinaryExpression": 30,
+        "Literal": 18,
+        "ReturnStatement": 1,
+        "ArrayExpression": 1
+      }
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:68926",
+      "name": "camera",
+      "line": 935,
+      "end": 966,
+      "params": [],
+      "bodyHash": "a4ae12257eb1901ac32f82647ff4e945b93955fc829077da5feae76b7361fcab",
+      "nodeKinds": {
+        "BlockStatement": 4,
+        "VariableDeclaration": 9,
+        "VariableDeclarator": 10,
+        "Identifier": 317,
+        "ArrowFunctionExpression": 1,
+        "ObjectExpression": 7,
+        "Property": 35,
+        "BinaryExpression": 64,
+        "MemberExpression": 118,
+        "CallExpression": 35,
+        "Literal": 70,
+        "ConditionalExpression": 15,
+        "IfStatement": 4,
+        "ExpressionStatement": 6,
+        "AssignmentExpression": 5,
+        "LogicalExpression": 2,
+        "UnaryExpression": 3
+      }
+    }
+  ],
+  "results": [
+    {
+      "file": "face.js",
+      "id": "face.js:4720",
+      "name": "fnv",
+      "line": 58,
+      "end": 62,
+      "params": [
+        "text"
+      ],
+      "bodyHash": "5d8daaa0b01bec74cd45ec346fa2a8f270fa038ccb5ec20fc901016e0b10b620",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 2,
+        "VariableDeclarator": 2,
+        "Identifier": 11,
+        "Literal": 2,
+        "ForOfStatement": 1,
+        "CallExpression": 2,
+        "MemberExpression": 1,
+        "NewExpression": 1,
+        "ExpressionStatement": 1,
+        "AssignmentExpression": 1,
+        "BinaryExpression": 3,
+        "ReturnStatement": 1
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 10,
+      "valid": 10,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "fnv1a64-code-units",
+          "matches": 7,
+          "total": 10,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                "é"
+              ],
+              "expected": {
+                "bigint": "775207407765167617"
+              },
+              "actual": {
+                "bigint": "12638336734137078692"
+              }
+            },
+            {
+              "args": [
+                "😀"
+              ],
+              "expected": {
+                "bigint": "18374412943757542024"
+              },
+              "actual": {
+                "bigint": "16565464328977483992"
+              }
+            },
+            {
+              "args": [
+                "a😀b"
+              ],
+              "expected": {
+                "bigint": "3730429687742664265"
+              },
+              "actual": {
+                "bigint": "8262681429145459521"
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "fnv1a64-code-points",
+          "matches": 7,
+          "total": 10,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                "é"
+              ],
+              "expected": {
+                "bigint": "775207407765167617"
+              },
+              "actual": {
+                "bigint": "12638336734137078692"
+              }
+            },
+            {
+              "args": [
+                "😀"
+              ],
+              "expected": {
+                "bigint": "18374412943757542024"
+              },
+              "actual": {
+                "bigint": "12760313255635922399"
+              }
+            },
+            {
+              "args": [
+                "a😀b"
+              ],
+              "expected": {
+                "bigint": "3730429687742664265"
+              },
+              "actual": {
+                "bigint": "13125346474166961330"
+              }
+            }
+          ]
+        },
+        {
+          "candidate": "fnv1a64-utf8",
+          "matches": 10,
+          "total": 10,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            ""
+          ],
+          "value": {
+            "bigint": "14695981039346656037"
+          }
+        },
+        {
+          "args": [
+            "a"
+          ],
+          "value": {
+            "bigint": "12638187200555641996"
+          }
+        },
+        {
+          "args": [
+            "abc"
+          ],
+          "value": {
+            "bigint": "16654208175385433931"
+          }
+        },
+        {
+          "args": [
+            "HOY"
+          ],
+          "value": {
+            "bigint": "5319975027197222851"
+          }
+        },
+        {
+          "args": [
+            "Toshkent"
+          ],
+          "value": {
+            "bigint": "2314624178202218761"
+          }
+        },
+        {
+          "args": [
+            "é"
+          ],
+          "value": {
+            "bigint": "775207407765167617"
+          }
+        },
+        {
+          "args": [
+            "😀"
+          ],
+          "value": {
+            "bigint": "18374412943757542024"
+          }
+        },
+        {
+          "args": [
+            "a😀b"
+          ],
+          "value": {
+            "bigint": "3730429687742664265"
+          }
+        },
+        {
+          "args": [
+            "123"
+          ],
+          "value": {
+            "bigint": "5003431119771845851"
+          }
+        },
+        {
+          "args": [
+            "Z"
+          ],
+          "value": {
+            "bigint": "12638252071741706445"
+          }
+        }
+      ]
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:3830",
+      "name": "saturate",
+      "line": 89,
+      "end": 89,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "602a3f5a3f75e96d5328ead05babf037869b7a2ca24758c3c93d1c36a8aee18e",
+      "nodeKinds": {
+        "CallExpression": 2,
+        "MemberExpression": 2,
+        "Identifier": 5,
+        "Literal": 2
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 15,
+      "valid": 15,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "v2",
+          "matches": 15,
+          "total": 15,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -1
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -0.25
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0.0031308
+          ],
+          "value": 0.0031308
+        },
+        {
+          "args": [
+            0.04045
+          ],
+          "value": 0.04045
+        },
+        {
+          "args": [
+            0.125
+          ],
+          "value": 0.125
+        },
+        {
+          "args": [
+            0.25
+          ],
+          "value": 0.25
+        },
+        {
+          "args": [
+            0.5
+          ],
+          "value": 0.5
+        },
+        {
+          "args": [
+            0.75
+          ],
+          "value": 0.75
+        }
+      ]
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:3885",
+      "name": "smoothstep",
+      "line": 90,
+      "end": 90,
+      "params": [
+        "a",
+        "b",
+        "x"
+      ],
+      "bodyHash": "db0283e7c8698fe4297c08fd0a8ddb7d17282c01c9ce993110a2949d2b0241a3",
+      "nodeKinds": {
+        "BlockStatement": 1,
+        "VariableDeclaration": 1,
+        "VariableDeclarator": 1,
+        "Identifier": 9,
+        "CallExpression": 1,
+        "BinaryExpression": 7,
+        "ReturnStatement": 1,
+        "Literal": 2
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 3375,
+      "valid": 3375,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "cubic-clamped-unit",
+          "matches": 635,
+          "total": 3375,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2,
+                -2,
+                -2
+              ],
+              "expected": {
+                "number": "NaN"
+              },
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -1
+              ],
+              "expected": 1,
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -0.25
+              ],
+              "expected": 1,
+              "actual": 0
+            }
+          ]
+        },
+        {
+          "candidate": "cubic-unit",
+          "matches": 160,
+          "total": 3375,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2,
+                -2,
+                -2
+              ],
+              "expected": {
+                "number": "NaN"
+              },
+              "actual": 28
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -1
+              ],
+              "expected": 1,
+              "actual": 28
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -0.25
+              ],
+              "expected": 1,
+              "actual": 28
+            }
+          ]
+        },
+        {
+          "candidate": "edge-a-b-x",
+          "matches": 3375,
+          "total": 3375,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        },
+        {
+          "candidate": "edge-x-a-b",
+          "matches": 225,
+          "total": 3375,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2,
+                -2,
+                -1
+              ],
+              "expected": 1,
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -0.25
+              ],
+              "expected": 1,
+              "actual": 0
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                0
+              ],
+              "expected": 1,
+              "actual": 0
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2
+          ],
+          "value": {
+            "number": "NaN"
+          }
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -1
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -0.25
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.0031308
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.04045
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.125
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.25
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.5
+          ],
+          "value": 1
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.75
+          ],
+          "value": 1
+        }
+      ]
+    },
+    {
+      "file": "field.js",
+      "id": "field.js:11845",
+      "name": "smooth",
+      "line": 282,
+      "end": 301,
+      "params": [],
+      "bodyHash": "48cb3768786e155b9545ba119c4de13404b16bdbd8005211c2930f3ebd7fa6b9",
+      "nodeKinds": {
+        "BlockStatement": 5,
+        "VariableDeclaration": 7,
+        "VariableDeclarator": 12,
+        "Identifier": 82,
+        "BinaryExpression": 20,
+        "Literal": 11,
+        "MemberExpression": 6,
+        "ArrowFunctionExpression": 4,
+        "CallExpression": 8,
+        "UnaryExpression": 1,
+        "ReturnStatement": 4,
+        "ArrayExpression": 3,
+        "ArrayPattern": 4,
+        "ObjectExpression": 1,
+        "Property": 5,
+        "ConditionalExpression": 1,
+        "FunctionExpression": 2,
+        "IfStatement": 1,
+        "ExpressionStatement": 2,
+        "AssignmentExpression": 2
+      },
+      "status": "HOLD",
+      "reason": "arity"
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4702",
+      "name": "clamp",
+      "line": 49,
+      "end": 49,
+      "params": [
+        "v",
+        "a",
+        "b"
+      ],
+      "bodyHash": "5e049bc4a516cc21605d3bb6a4062114006fea88fcad8eb233154f19017862d6",
+      "nodeKinds": {
+        "CallExpression": 2,
+        "MemberExpression": 2,
+        "Identifier": 7
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 3375,
+      "valid": 3375,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "v2",
+          "matches": 3375,
+          "total": 3375,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -1
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -0.25
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.0031308
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.04045
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.125
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.25
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.5
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.75
+          ],
+          "value": -2
+        }
+      ]
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4758",
+      "name": "seg",
+      "line": 50,
+      "end": 50,
+      "params": [
+        "v",
+        "a",
+        "b"
+      ],
+      "bodyHash": "de89177024ca12017cc5c5a071c9b71ab42cdb035bfeb66fed5ab2b48ac7030b",
+      "nodeKinds": {
+        "CallExpression": 1,
+        "Identifier": 5,
+        "BinaryExpression": 3,
+        "Literal": 2
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 3375,
+      "valid": 3375,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "segment-x-a-b",
+          "matches": 3375,
+          "total": 3375,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        },
+        {
+          "candidate": "segment-a-b-x",
+          "matches": 225,
+          "total": 3375,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2,
+                -2,
+                -1
+              ],
+              "expected": 0,
+              "actual": 1
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                -0.25
+              ],
+              "expected": 0,
+              "actual": 1
+            },
+            {
+              "args": [
+                -2,
+                -2,
+                0
+              ],
+              "expected": 0,
+              "actual": 1
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2
+          ],
+          "value": {
+            "number": "NaN"
+          }
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -1
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -0.25
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.0031308
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.04045
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.125
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.25
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.5
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.75
+          ],
+          "value": 0
+        }
+      ]
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4818",
+      "name": "lerp",
+      "line": 51,
+      "end": 51,
+      "params": [
+        "a",
+        "b",
+        "u"
+      ],
+      "bodyHash": "ed7daaecc5b030ae7bb8ba20930c56759f0ce77a8781ae8e6c72b5dc2d93eb3c",
+      "nodeKinds": {
+        "BinaryExpression": 3,
+        "Identifier": 4
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 3375,
+      "valid": 3375,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "v2",
+          "matches": 3375,
+          "total": 3375,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2,
+            -2,
+            -2
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -1
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            -0.25
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.0031308
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.04045
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.125
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.25
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.5
+          ],
+          "value": -2
+        },
+        {
+          "args": [
+            -2,
+            -2,
+            0.75
+          ],
+          "value": -2
+        }
+      ]
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4865",
+      "name": "smooth",
+      "line": 52,
+      "end": 52,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "2482e8664579911a1785eb1ca12fcd500352bb7a769ac092f4add0f98cd8fc02",
+      "nodeKinds": {
+        "BinaryExpression": 4,
+        "Identifier": 3,
+        "Literal": 2
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 15,
+      "valid": 15,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "v2",
+          "matches": 15,
+          "total": 15,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2
+          ],
+          "value": 28
+        },
+        {
+          "args": [
+            -1
+          ],
+          "value": 5
+        },
+        {
+          "args": [
+            -0.25
+          ],
+          "value": 0.21875
+        },
+        {
+          "args": [
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0.0031308
+          ],
+          "value": 0.000029344350288859773
+        },
+        {
+          "args": [
+            0.04045
+          ],
+          "value": 0.0047762387177499996
+        },
+        {
+          "args": [
+            0.125
+          ],
+          "value": 0.04296875
+        },
+        {
+          "args": [
+            0.25
+          ],
+          "value": 0.15625
+        },
+        {
+          "args": [
+            0.5
+          ],
+          "value": 0.5
+        },
+        {
+          "args": [
+            0.75
+          ],
+          "value": 0.84375
+        }
+      ]
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4907",
+      "name": "inout",
+      "line": 53,
+      "end": 53,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "5d9576150112bf31f8b725b4558b770a1ccf8e1d57735a9b58f679b6721cccaa",
+      "nodeKinds": {
+        "ConditionalExpression": 1,
+        "BinaryExpression": 8,
+        "Identifier": 7,
+        "Literal": 7,
+        "CallExpression": 1,
+        "MemberExpression": 1,
+        "UnaryExpression": 1
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 15,
+      "valid": 15,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "v2",
+          "matches": 15,
+          "total": 15,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2
+          ],
+          "value": -32
+        },
+        {
+          "args": [
+            -1
+          ],
+          "value": -4
+        },
+        {
+          "args": [
+            -0.25
+          ],
+          "value": -0.0625
+        },
+        {
+          "args": [
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0.0031308
+          ],
+          "value": 1.2275126228044799e-7
+        },
+        {
+          "args": [
+            0.04045
+          ],
+          "value": 0.0002647375645
+        },
+        {
+          "args": [
+            0.125
+          ],
+          "value": 0.0078125
+        },
+        {
+          "args": [
+            0.25
+          ],
+          "value": 0.0625
+        },
+        {
+          "args": [
+            0.5
+          ],
+          "value": 0.5
+        },
+        {
+          "args": [
+            0.75
+          ],
+          "value": 0.9375
+        }
+      ]
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:4990",
+      "name": "easeOut",
+      "line": 54,
+      "end": 54,
+      "params": [
+        "x"
+      ],
+      "bodyHash": "5afbea5177caa59b7e00e30cb89a5fd4c60b6d4b18e099912b9e6fc7314aabd7",
+      "nodeKinds": {
+        "BinaryExpression": 2,
+        "Literal": 3,
+        "CallExpression": 1,
+        "MemberExpression": 1,
+        "Identifier": 3
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 15,
+      "valid": 15,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "v2",
+          "matches": 15,
+          "total": 15,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2
+          ],
+          "value": -26
+        },
+        {
+          "args": [
+            -1
+          ],
+          "value": -7
+        },
+        {
+          "args": [
+            -0.25
+          ],
+          "value": -0.953125
+        },
+        {
+          "args": [
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0.0031308
+          ],
+          "value": 0.00936302496189556
+        },
+        {
+          "args": [
+            0.04045
+          ],
+          "value": 0.11650757689112501
+        },
+        {
+          "args": [
+            0.125
+          ],
+          "value": 0.330078125
+        },
+        {
+          "args": [
+            0.25
+          ],
+          "value": 0.578125
+        },
+        {
+          "args": [
+            0.5
+          ],
+          "value": 0.875
+        },
+        {
+          "args": [
+            0.75
+          ],
+          "value": 0.984375
+        }
+      ]
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:21598",
+      "name": "toLinear",
+      "line": 268,
+      "end": 268,
+      "params": [
+        "c"
+      ],
+      "bodyHash": "df33b89c94732448f55912ffc829234d32b40dee29991bbeace0ba4feef1ebd5",
+      "nodeKinds": {
+        "ConditionalExpression": 1,
+        "BinaryExpression": 4,
+        "Identifier": 5,
+        "Literal": 5,
+        "CallExpression": 1,
+        "MemberExpression": 1
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 15,
+      "valid": 15,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "srgb-unit",
+          "matches": 15,
+          "total": 15,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        },
+        {
+          "candidate": "srgb-byte",
+          "matches": 1,
+          "total": 15,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2
+              ],
+              "expected": -0.15479876160990713,
+              "actual": -0.000607053967097675
+            },
+            {
+              "args": [
+                -1
+              ],
+              "expected": -0.07739938080495357,
+              "actual": -0.0003035269835488375
+            },
+            {
+              "args": [
+                -0.25
+              ],
+              "expected": -0.01934984520123839,
+              "actual": -0.00007588174588720938
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2
+          ],
+          "value": -0.15479876160990713
+        },
+        {
+          "args": [
+            -1
+          ],
+          "value": -0.07739938080495357
+        },
+        {
+          "args": [
+            -0.25
+          ],
+          "value": -0.01934984520123839
+        },
+        {
+          "args": [
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0.0031308
+          ],
+          "value": 0.00024232198142414861
+        },
+        {
+          "args": [
+            0.04045
+          ],
+          "value": 0.0031308049535603713
+        },
+        {
+          "args": [
+            0.125
+          ],
+          "value": 0.014349874706802563
+        },
+        {
+          "args": [
+            0.25
+          ],
+          "value": 0.05087608817155679
+        },
+        {
+          "args": [
+            0.5
+          ],
+          "value": 0.21404114048223255
+        },
+        {
+          "args": [
+            0.75
+          ],
+          "value": 0.5225215539683921
+        }
+      ]
+    },
+    {
+      "file": "hoy.js",
+      "id": "hoy.js:21678",
+      "name": "toScreen8",
+      "line": 268,
+      "end": 268,
+      "params": [
+        "c"
+      ],
+      "bodyHash": "f44973b579ed6297961f048e410f502de9c1697e4972795e3f5ad89d2930d46d",
+      "nodeKinds": {
+        "CallExpression": 3,
+        "MemberExpression": 2,
+        "Identifier": 8,
+        "BinaryExpression": 6,
+        "Literal": 9,
+        "ConditionalExpression": 1
+      },
+      "status": "PASS_SAMPLED",
+      "attempted": 15,
+      "valid": 15,
+      "rejected": 0,
+      "reason": null,
+      "comparisons": [
+        {
+          "candidate": "srgb-byte-rounded",
+          "matches": 8,
+          "total": 15,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2
+              ],
+              "expected": 0,
+              "actual": -6589
+            },
+            {
+              "args": [
+                -1
+              ],
+              "expected": 0,
+              "actual": -3295
+            },
+            {
+              "args": [
+                -0.25
+              ],
+              "expected": 0,
+              "actual": -824
+            }
+          ]
+        },
+        {
+          "candidate": "srgb-byte-clamped-rounded",
+          "matches": 15,
+          "total": 15,
+          "status": "PASS_SAMPLED",
+          "mismatch": []
+        },
+        {
+          "candidate": "srgb-byte",
+          "matches": 2,
+          "total": 15,
+          "status": "HOLD",
+          "mismatch": [
+            {
+              "args": [
+                -2
+              ],
+              "expected": 0,
+              "actual": -6589.2
+            },
+            {
+              "args": [
+                -1
+              ],
+              "expected": 0,
+              "actual": -3294.6
+            },
+            {
+              "args": [
+                -0.25
+              ],
+              "expected": 0,
+              "actual": -823.65
+            }
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "args": [
+            -2
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -1
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            -0.25
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0
+          ],
+          "value": 0
+        },
+        {
+          "args": [
+            0.0031308
+          ],
+          "value": 10
+        },
+        {
+          "args": [
+            0.04045
+          ],
+          "value": 57
+        },
+        {
+          "args": [
+            0.125
+          ],
+          "value": 99
+        },
+        {
+          "args": [
+            0.25
+          ],
+          "value": 137
+        },
+        {
+          "args": [
+            0.5
+          ],
+          "value": 188
+        },
+        {
+          "args": [
+            0.75
+          ],
+          "value": 225
+        }
+      ]
+    }
+  ]
+}

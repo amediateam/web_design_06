@@ -2,6 +2,7 @@ name: Production discovery
 on:
   push:
     branches: [recovery/production-audit]
+    paths: [scripts/discover.py]
   workflow_dispatch:
 permissions:
   contents: read

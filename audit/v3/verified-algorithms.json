@@ -1,0 +1,125 @@
+{
+  "testedCommit": "1bf78cb3af86200c6c8a1792354afddc734eff5b",
+  "oracleRun": 49483712534,
+  "oracleJob": 152333235420,
+  "verified": [
+    {
+      "source": "face.js",
+      "sourceId": "face.js:4720",
+      "bodyHash": "5d8daaa0b01bec74cd45ec346fa2a8f270fa038ccb5ec20fc901016e0b10b620",
+      "name": "fnv",
+      "candidate": "fnv1a64-utf8",
+      "matches": 10,
+      "total": 10,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "field.js",
+      "sourceId": "field.js:3830",
+      "bodyHash": "602a3f5a3f75e96d5328ead05babf037869b7a2ca24758c3c93d1c36a8aee18e",
+      "name": "saturate",
+      "candidate": "v2",
+      "matches": 15,
+      "total": 15,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "field.js",
+      "sourceId": "field.js:3885",
+      "bodyHash": "db0283e7c8698fe4297c08fd0a8ddb7d17282c01c9ce993110a2949d2b0241a3",
+      "name": "smoothstep",
+      "candidate": "edge-a-b-x",
+      "matches": 3375,
+      "total": 3375,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:4702",
+      "bodyHash": "5e049bc4a516cc21605d3bb6a4062114006fea88fcad8eb233154f19017862d6",
+      "name": "clamp",
+      "candidate": "v2",
+      "matches": 3375,
+      "total": 3375,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:4758",
+      "bodyHash": "de89177024ca12017cc5c5a071c9b71ab42cdb035bfeb66fed5ab2b48ac7030b",
+      "name": "seg",
+      "candidate": "segment-x-a-b",
+      "matches": 3375,
+      "total": 3375,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:4818",
+      "bodyHash": "ed7daaecc5b030ae7bb8ba20930c56759f0ce77a8781ae8e6c72b5dc2d93eb3c",
+      "name": "lerp",
+      "candidate": "v2",
+      "matches": 3375,
+      "total": 3375,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:4865",
+      "bodyHash": "2482e8664579911a1785eb1ca12fcd500352bb7a769ac092f4add0f98cd8fc02",
+      "name": "smooth",
+      "candidate": "v2",
+      "matches": 15,
+      "total": 15,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:4907",
+      "bodyHash": "5d9576150112bf31f8b725b4558b770a1ccf8e1d57735a9b58f679b6721cccaa",
+      "name": "inout",
+      "candidate": "v2",
+      "matches": 15,
+      "total": 15,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:4990",
+      "bodyHash": "5afbea5177caa59b7e00e30cb89a5fd4c60b6d4b18e099912b9e6fc7314aabd7",
+      "name": "easeOut",
+      "candidate": "v2",
+      "matches": 15,
+      "total": 15,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:21598",
+      "bodyHash": "df33b89c94732448f55912ffc829234d32b40dee29991bbeace0ba4feef1ebd5",
+      "name": "toLinear",
+      "candidate": "srgb-unit",
+      "matches": 15,
+      "total": 15,
+      "status": "PASS_SAMPLED"
+    },
+    {
+      "source": "hoy.js",
+      "sourceId": "hoy.js:21678",
+      "bodyHash": "f44973b579ed6297961f048e410f502de9c1697e4972795e3f5ad89d2930d46d",
+      "name": "toScreen8",
+      "candidate": "srgb-byte-clamped-rounded",
+      "matches": 15,
+      "total": 15,
+      "status": "PASS_SAMPLED"
+    }
+  ],
+  "comparisons": 13600,
+  "scope": "sampled equivalence including NaN, not exhaustive proof; registry candidates isolated from production except previously confirmed saturate",
+  "hold": [
+    "Face draw/geometry/eyes/blink original equivalence",
+    "Field shaders and CPU/GPU original pixel parity",
+    "Spring/Camera/Animation Tracks original equivalence",
+    "Original runtime repeatability rate-limited"
+  ]
+}
