@@ -1,0 +1,217 @@
+{
+  "sourceArtifact": 16852245535,
+  "scope": "direct static call labels and lexical references; nested scopes not merged",
+  "dependencies": [
+    {
+      "file": "face.js",
+      "name": "draws",
+      "line": 65,
+      "externalBindings": [
+        "U64"
+      ],
+      "directCalls": [],
+      "gate": "HOLD"
+    },
+    {
+      "file": "face.js",
+      "name": "head",
+      "line": 97,
+      "externalBindings": [
+        "draws"
+      ],
+      "directCalls": [
+        "draws",
+        "Math.cos",
+        "Math.sin",
+        "map",
+        "next",
+        "points.push"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "face.js",
+      "name": "resolve",
+      "line": 114,
+      "externalBindings": [
+        "GRAY",
+        "MOUTHS",
+        "UNKNOWN",
+        "chars",
+        "draws",
+        "fnv"
+      ],
+      "directCalls": [
+        "chars",
+        "draws",
+        "fnv",
+        "Math.floor",
+        "Math.max",
+        "String",
+        "join",
+        "next",
+        "(computed)"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "face.js",
+      "name": "eyes",
+      "line": 246,
+      "externalBindings": [
+        "FAMILY",
+        "INK",
+        "box",
+        "chars",
+        "n"
+      ],
+      "directCalls": [
+        "chars",
+        "n",
+        "Math.max",
+        "Math.min",
+        "inks.map",
+        "join",
+        "letters.map"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "face.js",
+      "name": "moves",
+      "line": 294,
+      "externalBindings": [
+        "U64",
+        "draws"
+      ],
+      "directCalls": [
+        "draws",
+        "BigInt",
+        "BigInt.asUintN",
+        "Math.cos",
+        "Math.sin",
+        "next"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "face.js",
+      "name": "blink",
+      "line": 325,
+      "externalBindings": [],
+      "directCalls": [
+        "wait",
+        "WeakMap",
+        "matchMedia"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "field.js",
+      "name": "ring",
+      "line": 91,
+      "externalBindings": [],
+      "directCalls": [
+        "Math.exp"
+      ],
+      "gate": "HOLD",
+      "finding": "Original static structure includes Math.exp; neutral V4 ring is not a source transcription. Exact numeric mapping unknown."
+    },
+    {
+      "file": "field.js",
+      "name": "roundedBox",
+      "line": 92,
+      "externalBindings": [],
+      "directCalls": [
+        "Math.abs",
+        "Math.hypot",
+        "Math.max",
+        "Math.min"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "hoy.js",
+      "name": "stateAt",
+      "line": 115,
+      "externalBindings": [
+        "GOAL",
+        "HELD",
+        "LAND",
+        "OVER",
+        "T"
+      ],
+      "directCalls": [
+        "LAND.indexOf",
+        "T.fin.filter",
+        "T.hop.filter",
+        "T.ticks.filter"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "hoy.js",
+      "name": "spring",
+      "line": 151,
+      "externalBindings": [
+        "canLinear",
+        "sampled"
+      ],
+      "directCalls": [
+        "sampled",
+        "Math.exp",
+        "Math.round"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "hoy.js",
+      "name": "toLab",
+      "line": 269,
+      "externalBindings": [],
+      "directCalls": [
+        "Math.cbrt"
+      ],
+      "gate": "HOLD"
+    },
+    {
+      "file": "hoy.js",
+      "name": "camera",
+      "line": 935,
+      "externalBindings": [
+        "Q",
+        "SUPER",
+        "T",
+        "U",
+        "cam",
+        "geo",
+        "hoy",
+        "inout",
+        "lerp",
+        "list",
+        "openX",
+        "pull",
+        "requant",
+        "restAt",
+        "seg",
+        "shot",
+        "thread"
+      ],
+      "directCalls": [
+        "inout",
+        "lerp",
+        "mix",
+        "openX",
+        "requant",
+        "restAt",
+        "seg",
+        "Math.max",
+        "Math.min",
+        "cam.ax.toFixed",
+        "cam.ay.toFixed",
+        "toFixed"
+      ],
+      "gate": "HOLD"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "run": 49486217209,
+  "job": 152341470445,
+  "testedCommit": "86cd6522a68cace8f063bd54ae795ab01b39050b",
+  "conclusion": "success",
+  "historicalBlobs": 76,
+  "pythonTests": 15,
+  "prototypeTests": 3,
+  "build": "PASS",
+  "replay": {
+    "archived": {
+      "passed": 110,
+      "total": 110
+    },
+    "consistency": {
+      "passed": 13604,
+      "total": 13604,
+      "algorithms": 11
+    },
+    "fixture": {
+      "passed": 347,
+      "total": 347
+    },
+    "geometry": {
+      "observations": 80,
+      "paired": 40,
+      "exact": 37,
+      "bitmapEqual": 40,
+      "maxDelta": 246.15,
+      "largest": [
+        {
+          "width": 390,
+          "reduced": false,
+          "index": 2,
+          "scrollY": 8291,
+          "canvas": 0,
+          "gpu": [
+            60.61,
+            106.18,
+            273.51,
+            137.28
+          ],
+          "cpu": [
+            190.26,
+            294.12,
+            27.36,
+            27.36
+          ],
+          "delta": [
+            -129.65,
+            -187.94,
+            246.15,
+            109.92
+          ],
+          "maxAbs": 246.15,
+          "bitmapEqual": true
+        },
+        {
+          "width": 390,
+          "reduced": false,
+          "index": 2,
+          "scrollY": 8291,
+          "canvas": 1,
+          "gpu": [
+            13.95,
+            106.18,
+            362.09,
+            176.83
+          ],
+          "cpu": [
+            14,
+            294.12,
+            361.98,
+            176.78
+          ],
+          "delta": [
+            -0.05,
+            -187.94,
+            0.11,
+            0.05
+          ],
+          "maxAbs": 187.94,
+          "bitmapEqual": true
+        },
+        {
+          "width": 390,
+          "reduced": false,
+          "index": 3,
+          "scrollY": 12437,
+          "canvas": 0,
+          "gpu": [
+            17.39,
+            -876.9,
+            356.73,
+            609.45
+          ],
+          "cpu": [
+            20.81,
+            -876.9,
+            350.22,
+            606.55
+          ],
+          "delta": [
+            -3.42,
+            0,
+            6.51,
+            2.9
+          ],
+          "maxAbs": 6.51,
+          "bitmapEqual": true
+        }
+      ]
+    },
+    "tracks": 18,
+    "shaderMetadata": [
+      {
+        "file": "field.js",
+        "line": 12,
+        "sha256": "c124841f815b3ad6d9acb2c14b98856833d57c4dc5c6f6b321ed5213301d4cf3",
+        "chars": 76,
+        "uniforms": []
+      },
+      {
+        "file": "field.js",
+        "line": 18,
+        "sha256": "3854a4de4598a970f6d71e0efdedc11a5d158702b2207cf0fbbfc3a1b8a97547",
+        "chars": 2534,
+        "uniforms": [
+          {
+            "type": "vec2",
+            "name": "px"
+          },
+          {
+            "type": "vec3",
+            "name": "file"
+          },
+          {
+            "type": "vec4",
+            "name": "label"
+          }
+        ]
+      }
+    ],
+    "priorComparisons": 13600,
+    "productionRequests": 0
+  }
+}

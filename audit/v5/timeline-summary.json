@@ -1,0 +1,150 @@
+{
+  "summary": {
+    "pairs": 40,
+    "exact": 37,
+    "divergent": 3,
+    "bitmapEqual": 40,
+    "maxDelta": 246.15,
+    "positions": 20,
+    "divergentPositions": 2,
+    "missingControls": [
+      "timestamp at sample",
+      "animation phase",
+      "logical scene state",
+      "device pixel ratio",
+      "per-frame trajectory"
+    ],
+    "rootCause": "HOLD",
+    "productionRequests": 0
+  },
+  "findings": [
+    {
+      "width": 390,
+      "reduced": false,
+      "scrollY": 8291,
+      "canvas": 0,
+      "gpu": [
+        60.61,
+        106.18,
+        273.51,
+        137.28
+      ],
+      "cpu": [
+        190.26,
+        294.12,
+        27.36,
+        27.36
+      ],
+      "delta": [
+        -129.65,
+        -187.94,
+        246.15,
+        109.92
+      ],
+      "maxAbs": 246.15,
+      "bitmapEqual": true
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "scrollY": 8291,
+      "canvas": 1,
+      "gpu": [
+        13.95,
+        106.18,
+        362.09,
+        176.83
+      ],
+      "cpu": [
+        14,
+        294.12,
+        361.98,
+        176.78
+      ],
+      "delta": [
+        -0.05,
+        -187.94,
+        0.11,
+        0.05
+      ],
+      "maxAbs": 187.94,
+      "bitmapEqual": true
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "scrollY": 12437,
+      "canvas": 0,
+      "gpu": [
+        17.39,
+        -876.9,
+        356.73,
+        609.45
+      ],
+      "cpu": [
+        20.81,
+        -876.9,
+        350.22,
+        606.55
+      ],
+      "delta": [
+        -3.42,
+        0,
+        6.51,
+        2.9
+      ],
+      "maxAbs": 6.51,
+      "bitmapEqual": true
+    }
+  ],
+  "divergentPositions": [
+    {
+      "width": 390,
+      "reduced": false,
+      "scrollY": 8291,
+      "deltaRect": [
+        [
+          -129.65,
+          -187.94,
+          246.15,
+          109.92
+        ],
+        [
+          -0.05,
+          -187.94,
+          0.11,
+          0.05
+        ]
+      ],
+      "sharedVerticalDelta": -187.94,
+      "relativeOriginDelta": [
+        -129.6,
+        0
+      ]
+    },
+    {
+      "width": 390,
+      "reduced": false,
+      "scrollY": 12437,
+      "deltaRect": [
+        [
+          -3.42,
+          0,
+          6.51,
+          2.9
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sharedVerticalDelta": 0,
+      "relativeOriginDelta": [
+        -3.42,
+        0
+      ]
+    }
+  ]
+}

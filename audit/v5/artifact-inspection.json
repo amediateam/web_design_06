@@ -1,0 +1,79 @@
+{
+  "scope": "Two historical ZIPs downloaded and inspected locally; other 27 artifacts listed, not exhaustively extracted. No production requests.",
+  "archives": [
+    {
+      "id": 16852245535,
+      "run": 49482874979,
+      "name": "v2-static-evidence",
+      "sha256": "003d8c5090c2fc2c839782db5a30e104c07926cabee8fc4220375bace9036ce4",
+      "crc": "PASS",
+      "members": [
+        {
+          "path": "deep-profile.json",
+          "bytes": 3371786
+        },
+        {
+          "path": "math-comparison.json",
+          "bytes": 983
+        },
+        {
+          "path": "assets.json",
+          "bytes": 8372
+        }
+      ]
+    },
+    {
+      "id": 16852711146,
+      "run": 49483395502,
+      "name": "v3-runtime",
+      "sha256": "f5a751ed64e3b4885b90446eae1bb872b77c457bc2ba12067ed853eb6dec1632",
+      "crc": "PASS",
+      "members": [
+        {
+          "path": "runtime.json",
+          "bytes": 124260
+        }
+      ]
+    }
+  ],
+  "fullV2VectorReplay": {
+    "method": "Local Node v22.16.0, independent copies of previously verified formulas against original V2 recorded vectors",
+    "total": 2706,
+    "passed": 2706,
+    "maxAbsoluteError": 0,
+    "functions": [
+      {
+        "name": "saturate",
+        "passed": 11
+      },
+      {
+        "name": "clamp",
+        "passed": 1331
+      },
+      {
+        "name": "lerp",
+        "passed": 1331
+      },
+      {
+        "name": "smooth",
+        "passed": 11
+      },
+      {
+        "name": "inout",
+        "passed": 11
+      },
+      {
+        "name": "easeOut",
+        "passed": 11
+      }
+    ],
+    "notNewOriginalSamples": true
+  },
+  "sectionGeometry": {
+    "pairs": 80,
+    "exact": 80,
+    "allFourSections": true,
+    "source": "full V3 runtime artifact",
+    "scope": "historical DOM geometry only"
+  }
+}

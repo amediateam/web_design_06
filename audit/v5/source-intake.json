@@ -1,0 +1,56 @@
+{
+  "status": "HOLD_LOCAL_SOURCE",
+  "productionRequests": 0,
+  "files": [
+    {
+      "file": "site.js",
+      "expected": {
+        "sha256": "b7c6057009a55d175e74fe89993e5b0521fe48c8c8f1913fb038d43105675eae",
+        "bytes": 2033
+      },
+      "status": "MISSING",
+      "candidateCount": 0,
+      "exactCount": 0,
+      "candidates": []
+    },
+    {
+      "file": "face.js",
+      "expected": {
+        "sha256": "4afd86178e23dd622d0acbda1ea8e908221fa882a2339fab3646f40cfb5a65a3",
+        "bytes": 22994
+      },
+      "status": "MISSING",
+      "candidateCount": 0,
+      "exactCount": 0,
+      "candidates": []
+    },
+    {
+      "file": "field.js",
+      "expected": {
+        "sha256": "96039a8aaf43c326965ac840056d0d18fee4eedb9f83c199543b4e511f0acb24",
+        "bytes": 17883
+      },
+      "status": "MISSING",
+      "candidateCount": 0,
+      "exactCount": 0,
+      "candidates": []
+    },
+    {
+      "file": "hoy.js",
+      "expected": {
+        "sha256": "d4e163fca217266411effb80979e0be322e165cff2f1df51c0aaab00fa253786",
+        "bytes": 105929
+      },
+      "status": "MISSING",
+      "candidateCount": 0,
+      "exactCount": 0,
+      "candidates": []
+    }
+  ],
+  "issues": [
+    {
+      "input": "input-1",
+      "status": "MISSING"
+    }
+  ]
+}
